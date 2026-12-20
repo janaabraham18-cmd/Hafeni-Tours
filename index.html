@@ -5,32 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hafeni Tours | Cultural township tours in Swakopmund, Namibia</title>
 <meta name="description" content="Cultural tours led by Namibian guides through Mondesa and the grassroots communities of Swakopmund, Walvis Bay and Windhoek. Township tours, home cooking and coastal excursions since 2011.">
-<meta name="theme-color" content="#2A1420">
+<meta name="theme-color" content="#1E1C1A">
 <link rel="canonical" href="https://hafenitoursnam.com/">
 <link rel="icon" type="image/svg+xml" href="assets/hafeni-mark.svg">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hafeni Tours">
 <meta property="og:title" content="Hafeni Tours | Cultural township tours in Swakopmund, Namibia">
-<meta property="og:description" content="Meet Mondesa through the people who live there: markets, music and a hearty table of Namibian home cooking.">
+<meta property="og:description" content="Cultural tours led by Namibian guides, through the grassroots communities most visitors never get to see.">
 <meta property="og:url" content="https://hafenitoursnam.com/">
-<meta property="og:image" content="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+<meta property="og:image" content="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80&amp;h=630">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80">
-
 <style>
 :root{
-  --plum:#2A1420; --plum-2:#3A1D2C; --plum-3:#4B2939;
-  --fog:#EEEAE3; --stone:#DDD5CA;
-  --yellow:#F2C230; --yellow-h:#FFD75A;
-  --ink:#1B1418; --muted:#6D5E66; --muted-d:#CBBDC3;
+  --sand:#E9E1D3; --sand-2:#F3EEE5; --dune:#D6C7AE;
+  --char:#1E1C1A; --char-2:#2A2724; --char-3:#36322E; --night:#161412;
+  --ochre:#B8862F; --ochre-h:#D4A24C; --ochre-deep:#946A24; --ochre-ink:#7A591C;
+  --muted:#625B51; --muted-dune:#4F4941; --muted-d:#B5AC9F;
   --ease:cubic-bezier(.32,.72,0,1);
   --serif:"Instrument Serif", "Times New Roman", serif;
   --sans:"Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -39,303 +36,299 @@
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%; scroll-behavior:smooth; scroll-padding-top:96px}
-body{margin:0; background:var(--plum); color:var(--fog); font:400 17px/1.6 var(--sans); -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility}
+body{margin:0; background:var(--sand); color:var(--char); font:400 17px/1.6 var(--sans); -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility}
 @media (min-width:1000px){ body{font-size:18px} }
 img{display:block; max-width:100%; height:auto}
 a{color:inherit}
 button,input,select,textarea{font:inherit; color:inherit}
 h1,h2,h3{font-family:var(--serif); font-weight:400; line-height:1.02; letter-spacing:-.018em; margin:0; text-wrap:balance; hanging-punctuation:first allow-end}
 h1{letter-spacing:-.028em}
-p,li{text-wrap:pretty}
-h2{font-size:clamp(48px, 7.4vw, 112px)}
+h2{font-size:clamp(48px, 7.2vw, 112px)}
 h3{font-size:clamp(28px, 3vw, 40px); line-height:1.08}
-em{font-style:italic}
+p,li{text-wrap:pretty}
 p{margin:0}
+em{font-style:italic; color:var(--ochre-deep)}
+.dark em,.stop.feature em{color:var(--ochre)}
+.hero em{color:inherit}
 .wrap{width:100%; max-width:var(--max); margin-inline:auto; padding-inline:var(--pad)}
-.section{padding-block:clamp(88px, 12vw, 168px); position:relative}
-.eyebrow{display:inline-flex; align-items:center; gap:10px; font:500 13px/1 var(--sans); letter-spacing:.14em; text-transform:uppercase; color:var(--muted-d); margin-bottom:28px}
+.section{padding-block:clamp(96px, 13vw, 184px); position:relative}
+.eyebrow{display:inline-flex; align-items:center; gap:12px; font:500 12px/1 var(--sans); letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:28px}
 .eyebrow::before{content:""; width:28px; height:1px; background:currentColor; opacity:.6}
-.light .eyebrow{color:var(--muted)}
-.lede{font-size:clamp(17px, 1.5vw, 19px); font-weight:300; color:var(--muted-d); max-width:56ch}
-.light{background:var(--fog); color:var(--ink)}
-.light .lede{color:var(--muted)}
-.stone{background:var(--stone); color:var(--ink)}
-.stone .lede{color:var(--muted)}
-.stone .eyebrow{color:var(--muted)}
-.hl{color:var(--yellow)}
+.lede{font-size:clamp(17px, 1.5vw, 20px); font-weight:300; color:var(--muted); max-width:52ch}
+.dark{background:var(--char); color:var(--sand)}
+.dark .lede,.dark .eyebrow{color:var(--muted-d)}
+.dune{background:var(--dune)}
+.dune .lede,.dune .eyebrow{color:var(--muted-dune)}
 .sr-only{position:absolute!important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0}
 
-/* Focus */
-:focus-visible{outline:3px solid var(--yellow); outline-offset:3px; border-radius:12px}
-.skip{position:fixed; left:16px; top:-60px; z-index:200; background:var(--yellow); color:var(--ink); padding:12px 18px; border-radius:999px; text-decoration:none; font-weight:500}
+:focus-visible{outline:3px solid var(--ochre); outline-offset:3px; border-radius:6px}
+.skip{position:fixed; left:16px; top:-60px; z-index:200; background:var(--ochre); color:var(--char); padding:12px 18px; border-radius:999px; text-decoration:none; font-weight:500}
 .skip:focus{top:16px}
 
-/* Film grain */
-.grain{position:fixed; inset:-50%; width:200%; height:200%; pointer-events:none; z-index:150; opacity:.06;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-
 /* Buttons */
-.btn{--bg:var(--yellow); --fg:var(--ink); display:inline-flex; align-items:center; gap:14px; min-height:52px; padding:6px 6px 6px 24px; border-radius:999px; background:var(--bg); color:var(--fg); text-decoration:none; font-weight:500; font-size:16px; border:0; cursor:pointer; transition:transform .5s var(--ease), background-color .3s var(--ease); white-space:nowrap}
-.btn:hover{--bg:var(--yellow-h)}
+.btn{--bg:var(--ochre); --fg:var(--char); display:inline-flex; align-items:center; gap:14px; min-height:52px; padding:6px 6px 6px 24px; border-radius:999px; background:var(--bg); color:var(--fg); text-decoration:none; font-weight:500; font-size:16px; border:0; cursor:pointer; transition:transform .5s var(--ease), background-color .3s var(--ease); white-space:nowrap; align-self:flex-start}
+.btn:hover{--bg:var(--ochre-h)}
 .btn:active{transform:scale(.98)}
-.btn .arr{display:grid; place-items:center; width:40px; height:40px; border-radius:50%; background:var(--ink); color:var(--yellow); flex:none}
+.btn .arr{display:grid; place-items:center; width:40px; height:40px; border-radius:50%; background:var(--char); color:var(--ochre); flex:none}
 .btn .arr svg{width:16px; height:16px; transition:transform .5s var(--ease)}
 .btn:hover .arr svg{transform:translate(2px,-2px)}
-.btn.ghost{--bg:rgba(238,234,227,.08); --fg:var(--fog); box-shadow:inset 0 0 0 1px rgba(238,234,227,.22)}
-.btn.ghost:hover{--bg:rgba(238,234,227,.16)}
-.btn.ghost .arr{background:var(--fog); color:var(--plum)}
-.light .btn.ghost,.stone .btn.ghost{--fg:var(--ink); --bg:rgba(27,20,24,.05); box-shadow:inset 0 0 0 1px rgba(27,20,24,.18)}
-.light .btn.ghost .arr,.stone .btn.ghost .arr{background:var(--plum); color:var(--fog)}
+.btn.ghost{--bg:transparent; --fg:var(--char); box-shadow:inset 0 0 0 1px rgba(30,28,26,.28)}
+.btn.ghost:hover{--bg:rgba(30,28,26,.06)}
+.dark .btn.ghost,.hero .btn.ghost,.stop.feature .btn.ghost{--fg:var(--sand); box-shadow:inset 0 0 0 1px rgba(233,225,211,.34)}
+.dark .btn.ghost:hover,.hero .btn.ghost:hover,.stop.feature .btn.ghost:hover{--bg:rgba(233,225,211,.1)}
+.dark .btn.ghost .arr,.hero .btn.ghost .arr,.stop.feature .btn.ghost .arr{background:var(--sand); color:var(--char)}
+.btn.small{min-height:44px; padding-left:18px; font-size:15px}
+.btn.small .arr{width:34px; height:34px}
 .btns{display:flex; flex-wrap:wrap; gap:12px}
 
-
-/* Double-bezel card */
-.bezel{padding:6px; border-radius:28px; background:rgba(238,234,227,.05); box-shadow:inset 0 0 0 1px rgba(238,234,227,.12)}
-.bezel>.core{border-radius:22px; background:var(--plum-2); height:100%}
-.light .bezel,.stone .bezel{background:rgba(27,20,24,.04); box-shadow:inset 0 0 0 1px rgba(27,20,24,.1)}
-.light .bezel>.core{background:#fff}
-.stone .bezel>.core{background:var(--fog)}
-
 /* Reveal */
-.reveal{opacity:0; transform:translateY(18px); filter:blur(4px); transition:opacity 1.1s var(--ease), transform 1.1s var(--ease), filter 1.1s var(--ease)}
-.reveal.in{opacity:1; transform:none; filter:none}
-.no-js .reveal{opacity:1; transform:none; filter:none}
+.reveal{opacity:0; transform:translateY(18px); transition:opacity 1.1s var(--ease), transform 1.1s var(--ease)}
+.reveal.in{opacity:1; transform:none}
+.no-js .reveal{opacity:1; transform:none}
 
 /* ===== Nav ===== */
-.nav{position:fixed; top:14px; left:50%; transform:translateX(-50%); z-index:100; width:min(calc(100% - 24px), 1160px); display:flex; align-items:center; justify-content:space-between; gap:16px; padding:6px 6px 6px 16px; border-radius:999px; background:rgba(42,20,32,.74); -webkit-backdrop-filter:blur(18px) saturate(140%); backdrop-filter:blur(18px) saturate(140%); box-shadow:inset 0 0 0 1px rgba(238,234,227,.14)}
+.nav{position:fixed; top:14px; left:50%; transform:translateX(-50%); z-index:100; width:min(calc(100% - 24px), 1160px); display:flex; align-items:center; justify-content:space-between; gap:16px; padding:6px 6px 6px 16px; border-radius:999px; background:rgba(30,28,26,.72); color:var(--sand); -webkit-backdrop-filter:blur(18px) saturate(130%); backdrop-filter:blur(18px) saturate(130%); box-shadow:inset 0 0 0 1px rgba(233,225,211,.14)}
 .brand{display:flex; align-items:center; gap:10px; text-decoration:none; min-height:44px}
-.brand svg{width:34px; height:34px; color:var(--fog); flex:none}
+.brand svg{width:34px; height:34px; flex:none}
 .brand span{font-family:var(--serif); font-size:26px; line-height:1}
-.nav-links{display:none; list-style:none; margin:0; padding:0; gap:4px}
+.nav-links{display:none; list-style:none; margin:0; padding:0; gap:2px}
 .nav-links a{display:flex; align-items:center; min-height:44px; padding:0 12px; border-radius:999px; text-decoration:none; font-size:15px; color:var(--muted-d); transition:color .3s var(--ease), background-color .3s var(--ease)}
-.nav-links a:hover{color:var(--fog); background:rgba(238,234,227,.08)}
+.nav-links a:hover{color:var(--sand); background:rgba(233,225,211,.08)}
+.nav-cta{display:none}
 .nav .btn{min-height:44px; padding-left:18px; font-size:15px}
 .nav .btn .arr{width:34px; height:34px}
-.nav-cta{display:none}
-.burger{width:48px; height:48px; border-radius:50%; border:0; background:var(--yellow); cursor:pointer; position:relative; flex:none; z-index:2}
-.burger span{position:absolute; left:15px; width:18px; height:2px; background:var(--ink); border-radius:2px; transition:transform .5s var(--ease), opacity .3s var(--ease)}
+.burger{width:48px; height:48px; border-radius:50%; border:0; background:var(--ochre); cursor:pointer; position:relative; flex:none; z-index:2}
+.burger span{position:absolute; left:15px; width:18px; height:2px; background:var(--char); border-radius:2px; transition:transform .5s var(--ease)}
 .burger span:nth-child(1){top:19px}
 .burger span:nth-child(2){top:27px}
 .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(4px) rotate(45deg)}
 .burger[aria-expanded="true"] span:nth-child(2){transform:translateY(-4px) rotate(-45deg)}
-@media (min-width:1000px){
-  .nav{padding-left:20px}
-  .nav-links{display:flex}
-  .nav-cta{display:inline-flex}
-  .burger{display:none}
-}
-.menu{position:fixed; inset:0; z-index:90; background:var(--plum); display:flex; flex-direction:column; justify-content:center; padding:110px var(--pad) 40px; opacity:0; visibility:hidden; transition:opacity .6s var(--ease), visibility 0s linear .6s}
+@media (min-width:1000px){ .nav{padding-left:20px} .nav-links{display:flex} .nav-cta{display:inline-flex} .burger{display:none} }
+.menu{position:fixed; inset:0; z-index:90; background:var(--char); color:var(--sand); display:flex; flex-direction:column; justify-content:center; padding:110px var(--pad) 40px; opacity:0; visibility:hidden; transition:opacity .6s var(--ease), visibility 0s linear .6s}
 .menu.open{opacity:1; visibility:visible; transition:opacity .6s var(--ease)}
 .menu ol{list-style:none; margin:0; padding:0; counter-reset:m}
 .menu li{opacity:0; transform:translateY(24px); transition:opacity .7s var(--ease), transform .7s var(--ease)}
 .menu.open li{opacity:1; transform:none}
-.menu.open li:nth-child(1){transition-delay:.08s}.menu.open li:nth-child(2){transition-delay:.13s}.menu.open li:nth-child(3){transition-delay:.18s}.menu.open li:nth-child(4){transition-delay:.23s}.menu.open li:nth-child(5){transition-delay:.28s}.menu.open li:nth-child(6){transition-delay:.33s}.menu.open li:nth-child(7){transition-delay:.38s}
-.menu a{display:flex; align-items:baseline; gap:16px; padding:8px 0; font-family:var(--serif); font-size:clamp(40px, 11vw, 72px); line-height:1.05; text-decoration:none}
-.menu a::before{counter-increment:m; content:"0" counter(m); font:400 13px/1 var(--sans); color:var(--yellow); letter-spacing:.1em}
-.menu .menu-foot{margin-top:40px; color:var(--muted-d); font-size:15px; opacity:0; transition:opacity .7s var(--ease) .45s}
+.menu.open li:nth-child(1){transition-delay:.08s}.menu.open li:nth-child(2){transition-delay:.13s}.menu.open li:nth-child(3){transition-delay:.18s}.menu.open li:nth-child(4){transition-delay:.23s}.menu.open li:nth-child(5){transition-delay:.28s}.menu.open li:nth-child(6){transition-delay:.33s}
+.menu ol a{display:flex; align-items:baseline; gap:16px; padding:8px 0; font-family:var(--serif); font-size:clamp(38px, 10.5vw, 72px); line-height:1.05; text-decoration:none}
+.menu ol a::before{counter-increment:m; content:"0" counter(m); font:400 13px/1 var(--sans); color:var(--ochre); letter-spacing:.1em}
+.menu-foot{display:flex; flex-wrap:wrap; gap:0 20px; margin-top:40px; color:var(--muted-d); font-size:15px; opacity:0; transition:opacity .7s var(--ease) .45s}
 .menu.open .menu-foot{opacity:1}
-.menu .menu-foot{display:flex; flex-wrap:wrap; gap:0 20px}
-.menu .menu-foot a{display:inline-flex; align-items:center; min-height:44px; font:inherit; padding:0}
-.menu .menu-foot a::before{content:none}
+.menu-foot a{display:inline-flex; align-items:center; min-height:44px; text-decoration:none}
 body.locked{overflow:hidden}
 @media (min-width:1000px){ .menu{display:none} }
 
 /* ===== Hero ===== */
-.hero{position:relative; min-height:100svh; display:flex; align-items:flex-end; overflow:hidden; isolation:isolate}
+.hero{position:relative; min-height:100svh; display:flex; align-items:flex-end; overflow:hidden; isolation:isolate; color:var(--sand); background:var(--char)}
 .hero-media{position:absolute; inset:0; z-index:-1}
 .hero-media img{width:100%; height:100%; object-fit:cover; transform:scale(1.08); transition:transform 2.4s var(--ease)}
 .hero.ready .hero-media img{transform:scale(1)}
-.hero-media::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(42,20,32,.35) 0%, rgba(42,20,32,.1) 35%, rgba(42,20,32,.82) 78%, var(--plum) 100%)}
+.hero-media::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(30,28,26,.4) 0%, rgba(30,28,26,.08) 35%, rgba(30,28,26,.78) 76%, var(--char) 100%)}
 .hero .wrap{padding-bottom:clamp(48px, 8vw, 96px); padding-top:140px}
+.hero .eyebrow{color:#E3D9C8}
 .hero h1{font-size:clamp(58px, 10.8vw, 168px); max-width:11.5ch; margin-left:-.04em}
-.hero .lede{margin-top:28px; color:#E4D8DD}
+.hero .lede{margin-top:28px; color:#E3D9C8}
 .hero .btns{margin-top:36px}
+.facts{display:grid; list-style:none; margin:48px 0 0; padding:0; max-width:980px}
+.facts li{padding:14px 0; box-shadow:inset 0 1px 0 rgba(233,225,211,.2); font-size:15px; color:#E3D9C8}
+@media (min-width:800px){ .facts{grid-template-columns:repeat(3,1fr); gap:24px} }
 
-/* ===== 5. Morning carousel ===== */
-.morning-head{display:grid; gap:32px; align-items:end}
-@media (min-width:1000px){ .morning-head{grid-template-columns:1.2fr 1fr} }
-.morning-head .lede{margin-top:0}
-.car-ctrl{display:flex; gap:10px; margin-top:24px}
-.icon-btn{width:52px; height:52px; border-radius:50%; border:0; display:grid; place-items:center; cursor:pointer; background:var(--plum); color:var(--fog); transition:transform .5s var(--ease), opacity .3s var(--ease)}
-.icon-btn:active{transform:scale(.96)}
-.icon-btn:disabled{opacity:.35; cursor:default}
-.icon-btn svg{width:18px; height:18px}
-.track{display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding-inline:var(--pad); padding:8px var(--pad) 24px; margin-top:56px; list-style:none; scrollbar-width:none; overscroll-behavior-x:contain}
-.track::-webkit-scrollbar{display:none}
-.track:focus-visible{outline-offset:-3px; border-radius:28px}
-.stop{flex:0 0 min(78vw, 320px); scroll-snap-align:start}
-.stop .core{display:flex; flex-direction:column; justify-content:space-between; min-height:300px; padding:28px}
-.stop .num{font-family:var(--serif); font-size:96px; line-height:.9; color:var(--plum-3)}
-.stop h3{font-size:34px}
-.stop .tag{font-size:14px; color:var(--muted); margin-top:10px}
-.stop.feature .bezel{background:rgba(42,20,32,.12)}
-.stop.feature .core{background:var(--plum); color:var(--fog)}
-.stop.feature .num{color:var(--yellow)}
-.stop.feature .tag{color:var(--muted-d)}
-.morning-foot{display:flex; flex-wrap:wrap; gap:24px 48px; align-items:flex-end; justify-content:space-between; margin-top:32px; padding-top:28px; box-shadow:inset 0 1px 0 rgba(27,20,24,.14)}
+/* ===== About ===== */
+.about h2{font-size:clamp(44px, 7vw, 120px); max-width:17ch}
+.about-body{display:grid; gap:48px; margin-top:56px}
+@media (min-width:1000px){ .about-body{grid-template-columns:4fr 8fr; gap:64px; margin-top:96px} .about-body .lede{grid-column:2; font-size:22px; max-width:40ch; color:var(--char)} .about-body .pillars{grid-column:1 / -1} }
+.pillars{display:grid; grid-template-columns:1fr 1fr; list-style:none; margin:0; padding:0; box-shadow:inset 0 1px 0 rgba(30,28,26,.18)}
+.pillars li{display:flex; align-items:center; gap:14px; padding:22px 0; box-shadow:inset 0 -1px 0 rgba(30,28,26,.12)}
+.pillars svg{width:28px; height:28px; flex:none; color:var(--char)}
+.pillars .y{color:var(--ochre)}
+.pillars h3{font-size:clamp(22px, 2.2vw, 30px)}
+@media (min-width:1000px){ .pillars{grid-template-columns:repeat(4,1fr)} .pillars li{padding:28px 24px 28px 0} }
+
+/* ===== Full-bleed photo breaks ===== */
+.bleed{position:relative; height:clamp(420px, 78svh, 860px); overflow:hidden; background:var(--char)}
+.bleed img{width:100%; height:100%; object-fit:cover; transform:scale(1.06); transition:transform 2.2s var(--ease)}
+.bleed.in img{transform:scale(1)}
+.bleed figcaption{position:absolute; left:0; right:0; bottom:0; padding:28px var(--pad); color:var(--sand); font-size:14px; letter-spacing:.04em; background:linear-gradient(0deg, rgba(30,28,26,.6), transparent)}
+
+/* ===== A day in Mondesa ===== */
+.mondesa-intro{display:grid; gap:40px; align-items:end}
+@media (min-width:1000px){ .mondesa-intro{grid-template-columns:1.15fr 1fr; gap:64px} }
 .spec{display:flex; flex-wrap:wrap; gap:16px 48px; margin:0}
-.spec dt{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
-.spec dd{margin:6px 0 0; font-family:var(--serif); font-size:clamp(28px, 3vw, 40px); line-height:1}
-.spec .hl-p{color:var(--plum)}
+.spec dt{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted-dune)}
+.spec dd{margin:6px 0 0; font-family:var(--serif); font-size:clamp(30px, 3.2vw, 44px); line-height:1}
+.intro-foot{display:flex; flex-wrap:wrap; gap:28px 48px; align-items:flex-end; justify-content:space-between; margin-top:56px; padding-top:28px; box-shadow:inset 0 1px 0 rgba(30,28,26,.16)}
+.stops{list-style:none; margin:0; padding:0}
+.stop-n{font-size:13px; letter-spacing:.14em; color:var(--muted)}
+.stop-n span{color:var(--ochre-ink); font-weight:500}
+.stop h3{font-size:clamp(44px, 6vw, 96px); margin:16px 0 20px}
+.stop p:not(.stop-n){font-size:clamp(17px, 1.5vw, 20px); font-weight:300; color:var(--muted); max-width:38ch}
+/* photo stops: image and text side by side, alternating */
+.stop.photo{display:grid; background:var(--sand-2)}
+.stop-media{position:relative; aspect-ratio:4/5; overflow:hidden; background:var(--dune)}
+.stop-media img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transform:scale(1.05); transition:transform 1.8s var(--ease)}
+.stop.in .stop-media img{transform:scale(1)}
+.stop.photo .stop-text{padding:48px var(--pad) 72px}
+@media (min-width:1000px){
+  .stop.photo{grid-template-columns:55fr 45fr; min-height:92svh}
+  .stop.photo.flip{grid-template-columns:45fr 55fr}
+  .stop.photo.flip .stop-media{order:2}
+  .stop-media{aspect-ratio:auto}
+  .stop.photo .stop-text{align-self:center; padding:72px clamp(48px, 6vw, 112px)}
+}
+/* type-only stops: one big numeral and the words */
+.stop.type{background:var(--sand); padding-block:clamp(88px, 14vw, 168px)}
+.stop.type.alt{background:var(--dune)}
+.stop.type.alt p:not(.stop-n),.stop.type.alt .stop-n{color:var(--muted-dune)}
+.stop.type.alt .stop-n span{color:var(--char)}
+.dune em{color:var(--ochre-ink)}
+.stop.type .stop-text{display:grid; gap:8px; align-items:end}
+.big-n{font-family:var(--serif); font-size:clamp(140px, 30vw, 380px); line-height:.78; letter-spacing:-.04em; color:var(--dune); margin-left:-.05em}
+.stop.type.alt .big-n{color:var(--sand)}
+@media (min-width:1000px){ .stop.type .stop-text{grid-template-columns:auto 1fr; gap:72px; min-height:56svh} }
+.stop.feature{background:var(--char); color:var(--sand)}
+.stop.feature .big-n{color:var(--ochre)}
+.stop.feature p:not(.stop-n){color:var(--muted-d)}
+.stop.feature .stop-n{color:var(--muted-d)}
+.stop.feature .stop-n span{color:var(--ochre)}
+.stop.feature .btn{margin-top:28px}
 
-/* ===== 6. Restaurant ===== */
-.split{display:grid; background:var(--plum)}
-@media (min-width:1000px){ .split{grid-template-columns:1fr 1fr; min-height:760px} }
+/* ===== Restaurant ===== */
+.split{display:grid; background:var(--char); color:var(--sand)}
+@media (min-width:1000px){ .split{grid-template-columns:1fr 1fr; min-height:820px} }
 .split-media{position:relative; aspect-ratio:4/3; overflow:hidden}
 @media (min-width:1000px){ .split-media{aspect-ratio:auto} }
 .split-media img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
-.split-body{padding:clamp(56px, 8vw, 120px) var(--pad); display:flex; flex-direction:column; justify-content:center; gap:28px; max-width:720px}
+.split-body{padding:clamp(64px, 8vw, 128px) var(--pad); display:flex; flex-direction:column; justify-content:center; gap:28px; max-width:720px}
 .split-body h2{font-size:clamp(44px, 5.6vw, 88px)}
 .menu-list{list-style:none; margin:0; padding:0; max-width:520px}
-.menu-list li{display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:14px 0; box-shadow:inset 0 -1px 0 rgba(238,234,227,.14); font-family:var(--serif); font-size:26px; line-height:1.1}
+.menu-list li{display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:14px 0; box-shadow:inset 0 -1px 0 rgba(233,225,211,.16); font-family:var(--serif); font-size:26px; line-height:1.1}
 .menu-list .d{font:300 15px/1.3 var(--sans); color:var(--muted-d); text-align:right}
 
-/* ===== 7. Community ===== */
-.community{isolation:isolate; overflow:hidden}
+/* ===== Community ===== */
+.community{isolation:isolate; overflow:hidden; color:var(--sand)}
 .community-bg{position:absolute; inset:0; z-index:-1}
 .community-bg img{width:100%; height:100%; object-fit:cover}
-.community-bg::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(42,20,32,.72) 0%, rgba(42,20,32,.84) 55%, rgba(42,20,32,.94) 100%)}
-.year{font-family:var(--serif); font-size:clamp(140px, 30vw, 420px); line-height:.78; color:var(--yellow); letter-spacing:-.04em; margin-left:-.05em}
+.community-bg::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(30,28,26,.74) 0%, rgba(30,28,26,.86) 55%, rgba(30,28,26,.95) 100%)}
+.comm-head{display:grid; align-items:end}
+@media (min-width:1000px){ .comm-head{grid-template-columns:auto 1fr; gap:64px} }
+.year{font-family:var(--serif); font-size:clamp(140px, 30vw, 420px); line-height:.78; color:var(--ochre); letter-spacing:-.04em; margin-left:-.05em}
 .community h2{font-size:clamp(40px, 5.4vw, 84px); max-width:16ch; margin-top:28px}
-.comm-head{display:grid; gap:0; align-items:end}
-@media (min-width:1000px){ .comm-head{grid-template-columns:auto 1fr; gap:64px} .community h2{margin-top:0; padding-bottom:.4em} }
-.cards3{display:grid; gap:0; margin-top:72px}
-@media (min-width:800px){ .cards3{grid-template-columns:repeat(3,1fr); gap:40px} }
-.cards3 article{padding:28px 0 32px; box-shadow:inset 0 1px 0 rgba(238,234,227,.24)}
-.cards3 .n{font-size:13px; letter-spacing:.14em; color:var(--yellow); text-transform:uppercase}
-.cards3 h3{margin:20px 0 10px}
-.cards3 p{color:var(--muted-d); font-weight:300}
+@media (min-width:1000px){ .community h2{margin-top:0; padding-bottom:.4em} }
+.cols3{display:grid; margin-top:72px}
+@media (min-width:800px){ .cols3{grid-template-columns:repeat(3,1fr); gap:40px} }
+.cols3 article{padding:28px 0 32px; box-shadow:inset 0 1px 0 rgba(233,225,211,.26)}
+.cols3 .n{font-size:13px; letter-spacing:.14em; color:var(--ochre)}
+.cols3 h3{margin:20px 0 10px}
+.cols3 p{color:var(--muted-d); font-weight:300}
 
-/* ===== 8. Coast ===== */
-.coast-grid{display:grid; gap:24px; margin-top:64px; align-items:start}
-@media (min-width:1000px){ .coast-head{display:flex; flex-direction:column; align-items:flex-end; text-align:right} .coast-head h2{max-width:12ch} }
-@media (min-width:1000px){ .coast-grid{grid-template-columns:5fr 7fr; gap:32px} }
-.transfers .core{background:var(--plum)!important; color:var(--fog); padding:clamp(28px, 3vw, 40px)}
-.transfers h3{margin-bottom:8px}
-.transfers .sub{color:var(--muted-d); font-size:15px; margin-bottom:28px}
-.rows{list-style:none; margin:0; padding:0}
-.rows li{display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding:16px 0; box-shadow:inset 0 -1px 0 rgba(238,234,227,.12)}
-.rows .price{font-family:var(--serif); font-size:28px; white-space:nowrap; color:var(--yellow)}
-.transfers .note{margin-top:24px; font-size:15px; color:var(--muted-d)}
-.exc .core{padding:clamp(20px, 3vw, 36px)}
-.exc-head{display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding-bottom:16px; color:var(--muted); font-size:14px; letter-spacing:.06em; text-transform:uppercase}
-.exc .rows li{box-shadow:inset 0 -1px 0 rgba(27,20,24,.08)}
-.exc .rows li:last-child{box-shadow:none}
-.exc .rows .price{color:var(--plum); font-size:26px}
-.exc .rows .price small{font:400 13px var(--sans); color:var(--muted); margin-right:6px}
-.exc .meta{color:var(--muted); font-size:14px; margin-left:6px}
+/* ===== Tours ===== */
+.tours-head{display:grid; gap:24px; align-items:end}
+@media (min-width:1000px){ .tours-head{grid-template-columns:1.4fr 1fr} }
+.tours-head .lede{margin:0}
+.incl{color:var(--ochre-ink); font-weight:500}
+.chips{display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; margin:48px calc(var(--pad) * -1) 0; padding:4px var(--pad); list-style:none}
+.chips::-webkit-scrollbar{display:none}
+@media (min-width:1000px){ .chips{flex-wrap:wrap; overflow:visible; margin-inline:0; padding-inline:0} }
+.chip{flex:none; white-space:nowrap; min-height:44px; padding:0 18px; border-radius:999px; border:0; cursor:pointer; font-size:15px; background:transparent; box-shadow:inset 0 0 0 1px rgba(30,28,26,.24); color:var(--muted); transition:background-color .3s var(--ease), color .3s var(--ease), transform .5s var(--ease)}
+.chip:hover{color:var(--char); background:rgba(30,28,26,.05)}
+.chip:active{transform:scale(.98)}
+.chip[aria-pressed="true"]{background:var(--char); color:var(--sand); box-shadow:none}
+.tour-grid{display:grid; gap:56px 32px; margin-top:48px; list-style:none; padding:0}
+@media (min-width:700px){ .tour-grid{grid-template-columns:1fr 1fr} }
+@media (min-width:1000px){ .tour-grid{grid-template-columns:repeat(3,1fr); gap:72px 40px} }
+.tour{display:flex; flex-direction:column; gap:10px; min-width:0}
+.tour[hidden],.ask-row[hidden]{display:none}
+.tour-ph{position:relative; aspect-ratio:4/3; overflow:hidden; margin-bottom:12px; background:var(--dune)}
+.tour-ph img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform 1.2s var(--ease)}
+.tour:hover .tour-ph img{transform:scale(1.03)}
+.tag{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--ochre-ink)}
+.tour h3{font-size:clamp(28px, 2.6vw, 36px)}
+.line{color:var(--muted); font-weight:300; font-size:16px}
+.tour-foot{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 16px; margin:8px 0 10px; padding-top:14px; box-shadow:inset 0 1px 0 rgba(30,28,26,.14)}
+.when{font-size:14px; color:var(--muted)}
+.price{font-family:var(--serif); font-size:34px; line-height:1; color:var(--char); white-space:nowrap}
+.price small{font:400 13px var(--sans); color:var(--muted)}
+.tour .btn{min-height:44px; padding-left:18px; font-size:15px}
+.tour .btn .arr{width:34px; height:34px}
+.ask{margin-top:clamp(72px, 9vw, 120px)}
+.ask-head{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:12px 32px; padding-bottom:20px}
+.ask-head h3{font-size:clamp(32px, 3.6vw, 52px)}
+.ask-head p{color:var(--muted); font-size:15px}
+.ask-list{list-style:none; margin:0; padding:0; box-shadow:inset 0 1px 0 rgba(30,28,26,.18)}
+.ask-row{display:grid; gap:8px 32px; padding:24px 0; box-shadow:inset 0 -1px 0 rgba(30,28,26,.12); align-items:center}
+.ask-row h3{font-size:clamp(26px, 2.4vw, 34px)}
+.ask-row .btn{min-height:44px; padding-left:18px; font-size:15px; margin-top:8px}
+.ask-row .btn .arr{width:34px; height:34px}
+@media (min-width:1000px){ .ask-row{grid-template-columns:5fr 6fr auto} .ask-row .btn{margin-top:0} }
+.ask-more{margin-top:40px; display:flex; flex-wrap:wrap; gap:16px 32px; align-items:center}
+.ask-more p{font-family:var(--serif); font-size:clamp(28px, 3vw, 40px); line-height:1.1}
+.filter-empty{margin-top:24px; color:var(--muted)}
 
-/* ===== 9. Partners ===== */
-.partners{padding-block:64px; background:var(--fog); color:var(--ink); box-shadow:inset 0 1px 0 rgba(27,20,24,.08)}
+/* ===== Coast ===== */
+.coast-head{display:grid; gap:24px; align-items:end}
+@media (min-width:1000px){ .coast-head{grid-template-columns:1.2fr 1fr} }
+.coast-grid{display:grid; gap:56px; margin-top:72px; align-items:start}
+@media (min-width:1000px){ .coast-grid{grid-template-columns:5fr 7fr; gap:72px} }
+.table-h{display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding-bottom:16px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+.table-h h3{font-size:clamp(30px, 3vw, 40px); letter-spacing:-.018em; text-transform:none; color:var(--char)}
+.rows{list-style:none; margin:0; padding:0; box-shadow:inset 0 1px 0 rgba(30,28,26,.2)}
+.rows li{display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding:16px 0; box-shadow:inset 0 -1px 0 rgba(30,28,26,.1)}
+.rows .price{font-size:28px}
+.rows .meta{color:var(--muted); font-size:14px; margin-left:8px}
+.note{margin-top:20px; font-size:15px; color:var(--muted)}
+
+/* ===== Partners ===== */
+.partners{padding-block:72px; background:var(--dune)}
 .partners .wrap{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:24px 48px}
-.partners p{font-size:14px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+.partners p{font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted-dune)}
 .partners ul{display:flex; flex-wrap:wrap; gap:12px 48px; list-style:none; margin:0; padding:0}
-.partners li{font-family:var(--serif); font-size:clamp(26px, 3vw, 36px); color:var(--plum)}
+.partners li{font-family:var(--serif); font-size:clamp(26px, 3vw, 36px)}
 
-/* ===== 10. Reserve ===== */
-.reserve-grid{display:grid; gap:56px; margin-top:56px}
+/* ===== Reserve ===== */
 #res-h{font-size:clamp(52px, 9vw, 150px); max-width:12ch}
-@media (min-width:1000px){ .reserve-grid{grid-template-columns:5fr 7fr; gap:64px; margin-top:72px} }
-.contacts{list-style:none; margin:0; padding:0; display:grid; gap:4px}
-.contacts a{display:flex; align-items:center; gap:14px; min-height:52px; text-decoration:none; font-size:18px; transition:color .3s var(--ease); word-break:break-word}
-.contacts a:hover{color:var(--yellow)}
+.reserve-grid{display:grid; gap:56px; margin-top:56px}
+@media (min-width:1000px){ .reserve-grid{grid-template-columns:5fr 7fr; gap:72px; margin-top:80px} }
+.contacts{list-style:none; margin:32px 0 0; padding:0; display:grid; gap:4px}
+.contacts a,.contacts .plain{display:flex; align-items:center; gap:14px; min-height:52px; text-decoration:none; font-size:18px; word-break:break-word}
+.contacts a{transition:color .3s var(--ease)}
+.contacts a:hover{color:var(--ochre-h)}
 .contacts .k{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted-d); width:64px; flex:none}
-.contacts .plain{display:flex; gap:14px; align-items:center; min-height:52px; font-size:18px}
-form .core{padding:clamp(24px, 3vw, 40px); display:grid; gap:20px}
+.form{padding:clamp(24px, 3vw, 40px); display:grid; gap:20px; background:var(--char-2); border-radius:6px; box-shadow:inset 0 0 0 1px rgba(233,225,211,.1)}
 .field{display:grid; gap:8px}
 .field label{font-size:14px; color:var(--muted-d)}
-.field input,.field select,.field textarea{width:100%; min-height:52px; padding:14px 18px; border-radius:16px; border:0; background:rgba(238,234,227,.06); box-shadow:inset 0 0 0 1px rgba(238,234,227,.16); color:var(--fog); transition:box-shadow .3s var(--ease)}
-.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:3px solid var(--yellow); outline-offset:2px; border-radius:16px}
-.field select{appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23F2C230' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 18px center; padding-right:44px}
-.field select option{background:var(--plum); color:var(--fog)}
+.field input,.field select,.field textarea{width:100%; min-height:52px; padding:14px 18px; border-radius:4px; border:0; background:var(--char); box-shadow:inset 0 0 0 1px rgba(233,225,211,.2); color:var(--sand)}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:3px solid var(--ochre); outline-offset:2px}
+.field select{appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23B8862F' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 18px center; padding-right:44px}
+.field select option{background:var(--char); color:var(--sand)}
 .field textarea{min-height:120px; resize:vertical}
-.field input::placeholder,.field textarea::placeholder{color:rgba(203,189,195,.55)}
+.field input::placeholder,.field textarea::placeholder{color:rgba(181,172,159,.6)}
 .row2{display:grid; gap:20px}
 @media (min-width:600px){ .row2{grid-template-columns:1fr 1fr} }
 input[type="date"]::-webkit-calendar-picker-indicator{filter:invert(.85)}
 .form-note{font-size:14px; color:var(--muted-d)}
 
-/* ===== 11. Footer ===== */
-footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px) 0 40px; overflow:hidden}
+/* ===== Footer ===== */
+footer{background:var(--night); color:var(--sand); padding:clamp(72px, 10vw, 128px) 0 40px; overflow:hidden}
 .foot-mark{display:flex; align-items:center; gap:clamp(16px, 3vw, 40px)}
-.foot-mark svg{width:clamp(80px, 16vw, 200px); height:auto; color:var(--fog); flex:none}
+.foot-mark svg{width:clamp(80px, 16vw, 200px); height:auto; flex:none}
 .foot-mark .wm{font-family:var(--serif); font-size:clamp(88px, 22vw, 300px); line-height:.85; letter-spacing:-.03em}
 .foot-tag{margin-top:20px; color:var(--muted-d)}
 .foot-cols{display:grid; grid-template-columns:1fr 1fr; gap:40px 24px; margin-top:72px}
 @media (min-width:900px){ .foot-cols{grid-template-columns:repeat(4,1fr)} }
-.foot-cols h4{margin:0 0 12px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--yellow); font-weight:500}
+.foot-cols h4{margin:0 0 12px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--ochre); font-weight:500}
 .foot-cols ul{list-style:none; margin:0; padding:0}
 .foot-cols a{display:flex; align-items:center; min-height:44px; text-decoration:none; color:var(--muted-d); font-size:15px; transition:color .3s var(--ease); word-break:break-word}
-.foot-cols a:hover{color:var(--fog)}
-.foot-cols .soon{display:flex; align-items:center; min-height:44px; color:rgba(203,189,195,.5); font-size:15px}
-.foot-base{margin-top:64px; padding-top:28px; box-shadow:inset 0 1px 0 rgba(238,234,227,.1); display:grid; gap:12px; font-size:13px; color:var(--muted-d)}
-.foot-base a{display:inline-block; padding-block:12px; margin-block:-12px; text-decoration-color:rgba(203,189,195,.4); text-underline-offset:3px}
+.foot-cols a:hover{color:var(--sand)}
+.foot-cols .soon{display:flex; align-items:center; min-height:44px; color:rgba(181,172,159,.6); font-size:15px}
+.foot-base{margin-top:64px; padding-top:28px; box-shadow:inset 0 1px 0 rgba(233,225,211,.1); display:grid; gap:12px; font-size:13px; color:var(--muted-d)}
+.foot-base a{display:inline-block; padding-block:12px; margin-block:-12px; text-decoration-color:rgba(181,172,159,.4); text-underline-offset:3px}
 @media (min-width:900px){ .foot-base{grid-template-columns:auto 1fr auto; gap:32px} }
 
-
-/* Hero facts */
-.facts{display:grid; gap:0; list-style:none; margin:48px 0 0; padding:0; max-width:980px}
-.facts li{display:flex; align-items:baseline; gap:12px; padding:14px 0; box-shadow:inset 0 1px 0 rgba(238,234,227,.16); font-size:15px; color:#E4D8DD}
-.facts li::before{content:""; flex:none; width:6px; height:6px; border-radius:50%; background:var(--yellow); transform:translateY(-3px)}
-@media (min-width:800px){ .facts{grid-template-columns:repeat(3,1fr); gap:24px} }
-
-/* ===== 3. About ===== */
-.about h2{font-size:clamp(44px, 7vw, 120px); max-width:17ch}
-.about-body{display:grid; gap:48px; margin-top:56px}
-@media (min-width:1000px){ .about-body{grid-template-columns:4fr 8fr; gap:64px; align-items:start; margin-top:96px} .about-body .lede{grid-column:2; font-size:22px; max-width:40ch; color:var(--ink)} .about-body .icons{grid-column:1 / -1} }
-.icons{display:grid; grid-template-columns:1fr 1fr; list-style:none; margin:0; padding:0; box-shadow:inset 0 1px 0 rgba(27,20,24,.16)}
-.icons li{display:flex; align-items:center; gap:14px; padding:22px 0; box-shadow:inset 0 -1px 0 rgba(27,20,24,.1)}
-.icons svg{width:28px; height:28px; flex:none; color:var(--plum)}
-.icons svg .y{color:var(--yellow)}
-.icons h3{font-size:clamp(22px, 2.2vw, 30px)}
-@media (min-width:1000px){ .icons{grid-template-columns:repeat(4,1fr)} .icons li{padding:28px 24px 28px 0} }
-
-/* ===== 4. Tours ===== */
-.tours-head{display:grid; gap:24px; align-items:end}
-@media (min-width:1000px){ .tours-head{grid-template-columns:1.4fr 1fr} }
-.tours-head .lede{margin:0}
-.chips{display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; margin:40px calc(var(--pad) * -1) 0; padding:4px var(--pad); list-style:none}
-.chips::-webkit-scrollbar{display:none}
-@media (min-width:1000px){ .chips{flex-wrap:wrap; overflow:visible; margin-inline:0; padding-inline:0} }
-.chip{flex:none; white-space:nowrap; min-height:44px; padding:0 18px; border-radius:999px; border:0; cursor:pointer; font-size:15px; background:rgba(238,234,227,.06); box-shadow:inset 0 0 0 1px rgba(238,234,227,.18); color:var(--muted-d); transition:background-color .3s var(--ease), color .3s var(--ease), transform .5s var(--ease)}
-.chip:hover{color:var(--fog); background:rgba(238,234,227,.12)}
-.chip:active{transform:scale(.98)}
-.chip[aria-pressed="true"]{background:var(--yellow); color:var(--ink); box-shadow:none}
-.bento{display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); gap:16px; margin-top:32px; list-style:none; padding:0}
-.bento>li{grid-column:span 12; min-width:0}
-@media (min-width:700px){ .bento>li{grid-column:span 6} .bento>li.cta{grid-column:span 12} }
-@media (min-width:1000px){ .bento>li{grid-column:span 4} .bento>li.big,.bento>li.cta{grid-column:span 8} }
-.bento>li[hidden]{display:none}
-.tour .core{display:flex; flex-direction:column; overflow:hidden}
-.tour .ph{position:relative; aspect-ratio:4/3; overflow:hidden; border-radius:16px; margin:6px 6px 0}
-.tour.big .ph{aspect-ratio:16/10}
-@media (min-width:1000px){ .tour.big .ph{aspect-ratio:auto; flex:1 1 auto; min-height:300px} .tour.big .core{min-height:100%} }
-.tour .ph img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform 1.2s var(--ease)}
-.tour:hover .ph img{transform:scale(1.04)}
-.tour .tag{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--yellow)}
-.tour .body{padding:22px 22px 22px; display:flex; flex-direction:column; gap:10px; flex:none}
-.tour h3{font-size:clamp(28px, 2.6vw, 36px)}
-.tour.big h3{font-size:clamp(32px, 3.6vw, 52px)}
-.tour .line{color:var(--muted-d); font-weight:300; font-size:16px}
-.tour .foot{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px 16px; margin-top:12px}
-.tour .when{font-size:14px; color:var(--muted-d)}
-.tour .price{font-family:var(--serif); font-size:34px; line-height:1; color:var(--yellow); white-space:nowrap}
-.tour .price small{font:400 13px var(--sans); color:var(--muted-d); margin-left:4px}
-.tour .btn{align-self:flex-start; min-height:44px; padding-left:18px; font-size:15px}
-.tour .btn .arr{width:34px; height:34px}
-.tour.ask .price{font-size:26px}
-.cta .core{background:var(--plum-3); padding:clamp(28px, 4vw, 48px); display:flex; flex-direction:column; justify-content:space-between; gap:32px; min-height:100%}
-.cta h3{font-size:clamp(32px, 3.6vw, 52px); max-width:18ch}
-.incl{margin-top:20px; font-size:15px; color:var(--muted-d)}
-.incl b{color:var(--yellow); font-weight:500}
-.filter-status{margin-top:16px; font-size:14px; color:var(--muted-d)}
-
-/* Reduced motion */
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important; animation:none!important}
-  .reveal{opacity:1; transform:none; filter:none}
-  .hero-media img{transform:none}
+  .reveal{opacity:1; transform:none}
+  .hero-media img,.bleed img,.stop-media img{transform:none}
   .menu li{opacity:1; transform:none}
 }
 </style>
@@ -343,16 +336,15 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
 <body class="no-js">
 <script>document.body.classList.remove('no-js')</script>
 <a class="skip" href="#main">Skip to content</a>
-<div class="grain" aria-hidden="true"></div>
 
-<!-- Logo mark symbol (geometry from assets/hafeni-mark.svg, recoloured with currentColor) -->
+<!-- Logo mark (geometry from assets/hafeni-mark.svg; head in ochre for this palette) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mark" viewBox="0 0 512 512">
     <circle cx="256" cy="256" r="207.87" fill="none" stroke="currentColor" stroke-width="14.34"/>
     <rect x="180.34" y="188.3" width="47.79" height="195.13" rx="23.89" fill="currentColor"/>
     <rect x="283.88" y="188.3" width="47.79" height="195.13" rx="23.89" fill="currentColor"/>
     <circle cx="204.23" cy="150.47" r="24.69" fill="currentColor"/>
-    <circle cx="307.77" cy="150.47" r="24.69" fill="#F2C230"/>
+    <circle cx="307.77" cy="150.47" r="24.69" fill="#B8862F"/>
     <path d="M204.23 279.89 Q256 224.14 307.77 279.89" fill="none" stroke="currentColor" stroke-width="31.86" stroke-linecap="round"/>
     <path d="M94.72 383.43 L417.28 383.43" stroke="currentColor" stroke-width="14.34"/>
   </symbol>
@@ -361,14 +353,12 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
 
 <header>
   <nav class="nav" aria-label="Main">
-    <a class="brand" href="#top" aria-label="Hafeni Tours, home">
-      <svg aria-hidden="true"><use href="#mark"/></svg><span>Hafeni</span>
-    </a>
+    <a class="brand" href="#top" aria-label="Hafeni Tours, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Hafeni</span></a>
     <ul class="nav-links">
-      <li><a href="#tours">Tours</a></li>
       <li><a href="#mondesa">A day in Mondesa</a></li>
       <li><a href="#restaurant">Restaurant</a></li>
       <li><a href="#community">Community</a></li>
+      <li><a href="#tours">Tours</a></li>
       <li><a href="#coast">Coast &amp; transfers</a></li>
     </ul>
     <a class="btn nav-cta" href="#reserve">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
@@ -378,10 +368,10 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
 
 <div class="menu" id="menu" aria-hidden="true">
   <ol>
-    <li><a href="#tours">Tours</a></li>
     <li><a href="#mondesa">A day in Mondesa</a></li>
     <li><a href="#restaurant">Restaurant</a></li>
     <li><a href="#community">Community</a></li>
+    <li><a href="#tours">Tours</a></li>
     <li><a href="#coast">Coast &amp; transfers</a></li>
     <li><a href="#reserve">Reserve</a></li>
   </ol>
@@ -390,14 +380,9 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
 
 <main id="main">
 
-<!-- ===== 2. Hero ===== -->
+<!-- Hero -->
 <section class="hero" id="top">
-  <div class="hero-media">
-    <img src="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"
-         srcset="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=2200&amp;q=80 2200w"
-         sizes="100vw" width="1400" height="933" fetchpriority="high"
-         alt="Swakopmund beachfront at sunset">
-  </div>
+  <div class="hero-media"><img fetchpriority="high" width="1400" height="933" src="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="100vw" alt="Swakopmund beachfront at sunset"></div>
   <div class="wrap">
     <p class="eyebrow">Swakopmund · Walvis Bay · Windhoek</p>
     <h1>Eat, sleep &amp; travel <em>the Namibian way.</em></h1>
@@ -414,15 +399,13 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
   </div>
 </section>
 
-<!-- ===== 3. About ===== -->
-<section class="section light about" id="about" aria-labelledby="about-h">
+<!-- About -->
+<section class="section about" id="about" aria-labelledby="about-h">
   <div class="wrap">
-    <div class="reveal">
-      <h2 id="about-h">Namibia's stories are best told <em>in the townships, at the table,</em> by the people who live them.</h2>
-    </div>
+    <h2 id="about-h" class="reveal">Namibia’s stories are best told <em>in the townships, at the table,</em> by the people who live them.</h2>
     <div class="about-body">
-      <p class="lede reveal">Hafeni Tourism Group is based in Swakopmund. Our township tours bring together Namibia's history, culture, art and food, on community routes well away from the usual tourist trail.</p>
-      <ul class="icons">
+      <p class="lede reveal">Hafeni Tourism Group is based in Swakopmund. Our township tours bring together Namibia’s history, culture, art and food, on community routes well away from the usual tourist trail.</p>
+      <ul class="pillars">
         <li class="reveal"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="9" r="4"/><circle class="y" cx="24" cy="9" r="4" fill="currentColor" stroke="none"/><path d="M6 30v-8a7 7 0 0 1 14 0v8M20 22a6 6 0 0 1 10 4.5V30"/></svg> <h3>Local guides</h3></li>
         <li class="reveal"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 30s-11-6.5-11-14a6 6 0 0 1 11-3.3A6 6 0 0 1 29 16c0 7.5-11 14-11 14z"/><circle class="y" cx="18" cy="16" r="2.5" fill="currentColor" stroke="none"/></svg> <h3>Made personal</h3></li>
         <li class="reveal"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 28C8 15 16 8 29 7c0 13-7 21-19 21"/><path d="M8 28l11-11"/><circle class="y" cx="25" cy="11" r="2.5" fill="currentColor" stroke="none"/></svg> <h3>Eco-friendly</h3></li>
@@ -432,191 +415,69 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
   </div>
 </section>
 
-<!-- ===== 4. Tours ===== -->
-<section class="section" id="tours" aria-labelledby="tours-h">
-  <div class="wrap">
-    <div class="tours-head reveal">
-      <div>
-          <h2 id="tours-h">Choose how you want to <em>meet Namibia.</em></h2>
-      </div>
-      <p class="lede">Eleven tours, from a morning market walk to an evening at our table. <span class="incl"><b>Every tour includes pick-up.</b></span></p>
-    </div>
-    <ul class="chips" role="list" aria-label="Filter tours">
-      <li><button class="chip" type="button" data-filter="all" aria-pressed="true">All tours</button></li>
-      <li><button class="chip" type="button" data-filter="township" aria-pressed="false">Township life</button></li>
-      <li><button class="chip" type="button" data-filter="food" aria-pressed="false">Food</button></li>
-      <li><button class="chip" type="button" data-filter="after-dark" aria-pressed="false">After dark</button></li>
-      <li><button class="chip" type="button" data-filter="coast" aria-pressed="false">Coast &amp; desert</button></li>
-      <li><button class="chip" type="button" data-filter="cruise" aria-pressed="false">Cruise guests</button></li>
-    </ul>
-    <p class="filter-status sr-only" id="filter-status" role="status" aria-live="polite"></p>
-    <ul class="bento">
-    <li class="tour big reveal" data-cats="township food"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="1400" height="875" src="https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Colourful historic buildings and palm trees in Swakopmund"></div>
-      <div class="body">
-        <p class="tag">Township life</p>
-        <h3>Mondesa Cultural Township Tour</h3>
-        <p class="line">Nine stops in three hours: the market, a school, the women’s arts centre and the DRC settlement, then lunch at our table.</p>
-        <div class="foot"><span class="when">3 hrs · 10:00 or 15:00</span><span class="price">N$900<small>pp</small></span></div>
-        <a class="btn" href="#reserve" data-tour="Mondesa Cultural Township Tour" aria-label="Reserve: Mondesa Cultural Township Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="tour reveal" data-cats="township after-dark"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1592654366054-3edfaf6caca1?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Waves breaking by the Swakopmund jetty at sunset"></div>
-      <div class="body">
-        <p class="tag">After dark</p>
-        <h3>Mondesa by Night</h3>
-        <p class="line">Mondesa in the evening, for guests who spend their days in the dunes.</p>
-        <div class="foot"><span class="when">3 to 4 hrs · 17:00 or 17:30</span><span class="price">N$1,000<small>pp</small></span></div>
-        <a class="btn" href="#reserve" data-tour="Mondesa by Night" aria-label="Reserve: Mondesa by Night">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="tour reveal" data-cats="food township"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Food frying over an open fire at an outdoor market"></div>
-      <div class="body">
-        <p class="tag">Food</p>
-        <h3>Traditional Township Cooking Experience</h3>
-        <p class="line">Learn the dishes we serve at Hafeni, from ombidi to mopane worms.</p>
-        <div class="foot"><span class="when">3 hrs · 10:00 and 15:00</span><span class="price">N$1,100<small>pp</small></span></div>
-        <a class="btn" href="#reserve" data-tour="Traditional Township Cooking Experience" aria-label="Reserve: Traditional Township Cooking Experience">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="tour big reveal" data-cats="coast"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="1400" height="875" src="https://images.unsplash.com/photo-1693837996567-1ed7f5138cb2?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Namib dunes meeting the Atlantic coast"></div>
-      <div class="body">
-        <p class="tag">Coast &amp; desert</p>
-        <h3>Topnaar Community Tour</h3>
-        <p class="line">The Topnaar have lived along the Kuiseb River, where the Namib meets the coast, for centuries.</p>
-        <div class="foot"><span class="when">4 hrs · from 10:00</span><span class="price">N$1,600<small>pp</small></span></div>
-        <a class="btn" href="#reserve" data-tour="Topnaar Community Tour" aria-label="Reserve: Topnaar Community Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="tour reveal" data-cats="coast"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1639402479720-fb4464582470?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Flamingos on the Walvis Bay lagoon"></div>
-      <div class="body">
-        <p class="tag">Coast &amp; desert</p>
-        <h3>Walvis Bay Scenic Tour</h3>
-        <p class="line">Flamingos on the lagoon, the harbour, and the town between them.</p>
-        <div class="foot"><span class="when">Min. 2 guests</span><span class="price">N$1,500<small>pp</small></span></div>
-        <a class="btn" href="#reserve" data-tour="Walvis Bay Scenic Tour" aria-label="Reserve: Walvis Bay Scenic Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="tour reveal" data-cats="cruise township"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1591375458792-2bebe9defd19?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Aerial view of a harbour and town on the Namibian coast"></div>
-      <div class="body">
-        <p class="tag">Cruise guests</p>
-        <h3>Cruise Liner Cultural Tours</h3>
-        <p class="line">Built around your ship’s hours, from the quay and back again.</p>
-        <div class="foot"><span class="when">4 to 6 hrs</span><span class="price">N$1,400<small>pp</small></span></div>
-        <a class="btn" href="#reserve" data-tour="Cruise Liner Cultural Tours" aria-label="Reserve: Cruise Liner Cultural Tours">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="tour ask reveal" data-cats="food after-dark township"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Dancers in traditional dress performing outdoors"></div>
-      <div class="body">
-        <p class="tag">Food</p>
-        <h3>Traditional Dinner in the Township</h3>
-        <p class="line">Supper at Hafeni: a traditional meal, local drinks, and young performers from Mondesa.</p>
-        <div class="foot"><span class="when">Evening</span><span class="price">Ask us</span></div>
-        <a class="btn" href="#reserve" data-tour="Traditional Dinner in the Township" aria-label="Ask about this: Traditional Dinner in the Township">Ask about this <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="tour ask reveal" data-cats="culture"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1658239827367-2a7ee4d5c4eb?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="A Himba woman in traditional dress and jewellery"></div>
-      <div class="body">
-        <p class="tag">Culture</p>
-        <h3>Nomadic Himba Cultural Tour</h3>
-        <p class="line">Meet Himba hosts and the traditions of Namibia’s north-west.</p>
-        <div class="foot"><span class="when">On request</span><span class="price">Ask us</span></div>
-        <a class="btn" href="#reserve" data-tour="Nomadic Himba Cultural Tour" aria-label="Ask about this: Nomadic Himba Cultural Tour">Ask about this <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="tour ask reveal" data-cats="township"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1592654366365-ef1c15aedf0c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="A palm-lined street in Swakopmund with dunes beyond"></div>
-      <div class="body">
-        <p class="tag">Township life</p>
-        <h3>Mondesa Township Bicycle Tour</h3>
-        <p class="line">The Mondesa route by bike: slower than the van, quicker than walking.</p>
-        <div class="foot"><span class="when">On request</span><span class="price">Ask us</span></div>
-        <a class="btn" href="#reserve" data-tour="Mondesa Township Bicycle Tour" aria-label="Ask about this: Mondesa Township Bicycle Tour">Ask about this <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="tour ask reveal" data-cats="culture"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1579780420904-759fb0f2e489?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="A historic church with a clock tower in Swakopmund"></div>
-      <div class="body">
-        <p class="tag">Culture</p>
-        <h3>Historic City Tour</h3>
-        <p class="line">Swakopmund’s German-era buildings, and who built them.</p>
-        <div class="foot"><span class="when">On request</span><span class="price">Ask us</span></div>
-        <a class="btn" href="#reserve" data-tour="Historic City Tour" aria-label="Ask about this: Historic City Tour">Ask about this <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="tour ask reveal" data-cats="township"><article class="bezel"><div class="core">
-      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1586100810957-e4a1fed8c645?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Christ Church, a landmark in Windhoek"></div>
-      <div class="body">
-        <p class="tag">Township life</p>
-        <h3>Windhoek Katutura Township Tour</h3>
-        <p class="line">Its name means “the place where people do not want to live”. Today it is Windhoek’s largest township.</p>
-        <div class="foot"><span class="when">On request</span><span class="price">Ask us</span></div>
-        <a class="btn" href="#reserve" data-tour="Windhoek Katutura Township Tour" aria-label="Ask about this: Windhoek Katutura Township Tour">Ask about this <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      </div>
-    </div></article></li>
-    <li class="cta reveal" data-cats="all"><div class="bezel"><div class="core">
-      <h3>Can’t choose? <em>Ask us.</em></h3>
-      <p class="line" style="color:var(--muted-d)">Send your dates and what you’re curious about. We’ll suggest a day, or put two tours together.</p>
-      <div class="btns"><a class="btn" href="https://wa.me/264812773074?text=Hello%20Hafeni%20Tours%2C%20I%20have%20a%20question%20about%20your%20tours." target="_blank" rel="noopener">Ask on WhatsApp <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
-    </div></div></li>
-    </ul>
-  </div>
-</section>
+<figure class="bleed" style="margin:0">
+  <img loading="lazy" decoding="async" width="1400" height="933" src="https://images.unsplash.com/photo-1579780420904-759fb0f2e489?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1579780420904-759fb0f2e489?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1579780420904-759fb0f2e489?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1579780420904-759fb0f2e489?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="100vw" alt="A historic church with a clock tower in Swakopmund">
+  <figcaption>Swakopmund, on the Atlantic edge of the Namib.</figcaption>
+</figure>
 
-<!-- ===== 5. A morning in Mondesa ===== -->
-<section class="section stone" id="mondesa" aria-labelledby="mondesa-h">
+<!-- A day in Mondesa -->
+<section class="section dune" id="mondesa" aria-labelledby="mondesa-h">
   <div class="wrap">
-    <div class="morning-head reveal">
+    <div class="mondesa-intro reveal">
       <div>
-        <p class="eyebrow">The Mondesa tour</p>
+        <p class="eyebrow">The Mondesa Cultural Township Tour</p>
         <h2 id="mondesa-h">A morning <em>in Mondesa.</em></h2>
       </div>
-      <div>
-        <p class="lede">Mondesa was founded in the early 1960s as housing for Black migrant workers under apartheid. Today it is home to people from all 14 of Namibia's regions.</p>
-        <div class="car-ctrl">
-          <button class="icon-btn" type="button" data-dir="-1" aria-label="Previous stop" aria-controls="stops"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <button class="icon-btn" type="button" data-dir="1" aria-label="Next stop" aria-controls="stops"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        </div>
-      </div>
+      <p class="lede">Nine stops, from pick-up to the last song.</p>
     </div>
-  </div>
-  <ol class="track reveal" id="stops" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Nine stops on the Mondesa tour. Use the left and right arrow keys to move.">
-    <li class="stop"><div class="bezel"><div class="core"><span class="num" aria-hidden="true">01</span><div><h3>Pick-up</h3></div></div></div></li>
-    <li class="stop"><div class="bezel"><div class="core"><span class="num" aria-hidden="true">02</span><div><h3>On the road</h3></div></div></div></li>
-    <li class="stop"><div class="bezel"><div class="core"><span class="num" aria-hidden="true">03</span><div><h3>Arrival</h3></div></div></div></li>
-    <li class="stop"><div class="bezel"><div class="core"><span class="num" aria-hidden="true">04</span><div><h3>The market</h3></div></div></div></li>
-    <li class="stop"><div class="bezel"><div class="core"><span class="num" aria-hidden="true">05</span><div><h3>School visit</h3></div></div></div></li>
-    <li class="stop"><div class="bezel"><div class="core"><span class="num" aria-hidden="true">06</span><div><h3>Women's arts centre</h3></div></div></div></li>
-    <li class="stop"><div class="bezel"><div class="core"><span class="num" aria-hidden="true">07</span><div><h3>DRC settlement</h3></div></div></div></li>
-    <li class="stop feature"><div class="bezel"><div class="core"><span class="num" aria-hidden="true">08</span><div><h3>Lunch at Hafeni</h3><p class="tag">At our own restaurant</p></div></div></div></li>
-    <li class="stop"><div class="bezel"><div class="core"><span class="num" aria-hidden="true">09</span><div><h3>Performance</h3></div></div></div></li>
-  </ol>
-  <div class="wrap">
-    <div class="morning-foot reveal">
+    <div class="intro-foot reveal">
       <dl class="spec">
         <div><dt>Length</dt><dd>3 hours</dd></div>
         <div><dt>Starts</dt><dd>10:00 or 15:00</dd></div>
-        <div><dt>Per person</dt><dd class="hl-p">N$900</dd></div>
+        <div><dt>Per person</dt><dd>N$900</dd></div>
       </dl>
       <a class="btn" href="#reserve" data-tour="Mondesa Cultural Township Tour">Reserve this tour <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
     </div>
   </div>
 </section>
 
-<!-- ===== 6. Restaurant ===== -->
-<section class="split" id="restaurant" aria-labelledby="rest-h">
-  <div class="split-media">
-    <img loading="lazy" decoding="async" width="1400" height="1050"
-         src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"
-         alt="Cooked greens served with maize porridge">
-  </div>
+<ol class="stops" aria-label="The nine stops of the Mondesa tour">
+  <li class="stop photo">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1592654366365-ef1c15aedf0c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1592654366365-ef1c15aedf0c?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1592654366365-ef1c15aedf0c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1592654366365-ef1c15aedf0c?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="A palm-lined street in Swakopmund with dunes beyond"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>01</span> / 09</p><h3>Pick-up</h3><p>We collect you in Swakopmund at 10:00 or 15:00. Every tour includes pick-up.</p></div>
+  </li>
+  <li class="stop type">
+    <div class="wrap stop-text reveal"><span class="big-n" aria-hidden="true">02</span><div><p class="stop-n"><span>02</span> / 09</p><h3>On the road</h3><p>A short drive out of the town centre. Your guide starts the story on the way.</p></div></div>
+  </li>
+  <li class="stop photo">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="Colourful historic buildings and palm trees in Swakopmund"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>03</span> / 09</p><h3>Arrival</h3><p>Mondesa was built in the early 1960s as housing for Black migrant workers under apartheid. Today it is home to people from all 14 of Namibia’s regions.</p></div>
+  </li>
+  <li class="stop photo flip">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="Food frying over an open fire at an outdoor market"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>04</span> / 09</p><h3>The market</h3><p>Fresh produce and street food, cooked over open fires.</p></div>
+  </li>
+  <li class="stop type">
+    <div class="wrap stop-text reveal"><span class="big-n" aria-hidden="true">05</span><div><p class="stop-n"><span>05</span> / 09</p><h3>School visit</h3><p>We stop at a local school, one of those we support through our tourism network.</p></div></div>
+  </li>
+  <li class="stop type alt">
+    <div class="wrap stop-text reveal"><span class="big-n" aria-hidden="true">06</span><div><p class="stop-n"><span>06</span> / 09</p><h3>Women’s arts centre</h3><p>Crafts made and sold by women from the community.</p></div></div>
+  </li>
+  <li class="stop type">
+    <div class="wrap stop-text reveal"><span class="big-n" aria-hidden="true">07</span><div><p class="stop-n"><span>07</span> / 09</p><h3>DRC settlement</h3><p>The Democratic Resettlement Community: Swakopmund’s informal settlement, and the part of town most visitors never see.</p></div></div>
+  </li>
+  <li class="stop type feature">
+    <div class="wrap stop-text reveal"><span class="big-n" aria-hidden="true">08</span><div><p class="stop-n"><span>08</span> / 09</p><h3>Lunch at Hafeni</h3><p>A traditional meal at our own restaurant. More about the table below.</p><a class="btn ghost" href="#restaurant">The restaurant <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div></div>
+  </li>
+  <li class="stop photo">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="Dancers in traditional dress performing outdoors"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>09</span> / 09</p><h3>Performance</h3><p>Young performers from Mondesa close the morning with song and dance.</p></div>
+  </li>
+</ol>
+
+<!-- Restaurant -->
+<section class="split dark" id="restaurant" aria-labelledby="rest-h">
+  <div class="split-media"><img loading="lazy" decoding="async" width="1400" height="1050" src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 50vw, 100vw" alt="Cooked greens served with maize porridge"></div>
   <div class="split-body reveal">
     <p class="eyebrow">Hafeni Traditional Restaurant</p>
     <h2 id="rest-h">A hearty table of <em>Namibian home cooking.</em></h2>
@@ -634,18 +495,15 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
   </div>
 </section>
 
-<!-- ===== 7. Community ===== -->
-<section class="section community" id="community" aria-labelledby="comm-h">
-  <div class="community-bg" aria-hidden="true">
-    <img loading="lazy" decoding="async" width="1400" height="933"
-         src="https://images.unsplash.com/photo-1615277716473-64285a2356df?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="">
-  </div>
+<!-- Community -->
+<section class="section community dark" id="community" aria-labelledby="comm-h">
+  <div class="community-bg" aria-hidden="true"><img loading="lazy" decoding="async" width="1400" height="933" src="https://images.unsplash.com/photo-1615277716473-64285a2356df?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1615277716473-64285a2356df?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1615277716473-64285a2356df?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1615277716473-64285a2356df?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="100vw" alt=""></div>
   <div class="wrap">
     <div class="reveal comm-head">
       <p class="year" aria-hidden="true">2011</p>
       <h2 id="comm-h"><span class="sr-only">Since 2011: </span>Uplifting local communities through cultural tourism, <em>since day one.</em></h2>
     </div>
-    <div class="cards3">
+    <div class="cols3">
       <article class="reveal"><p class="n">01</p><h3>Creating jobs</h3><p>Every tour pays guides, cooks and performers from the community.</p></article>
       <article class="reveal"><p class="n">02</p><h3>Buying local</h3><p>We buy from Mondesa’s markets, artisans and small businesses.</p></article>
       <article class="reveal"><p class="n">03</p><h3>Giving back</h3><p>Through our global tourism network, we support schools and kindergartens.</p></article>
@@ -653,116 +511,203 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
   </div>
 </section>
 
-<!-- ===== 8. Activity hub & transfers ===== -->
-<section class="section light" id="coast" aria-labelledby="coast-h">
+<!-- Tours -->
+<section class="section" id="tours" aria-labelledby="tours-h">
   <div class="wrap">
-    <div class="reveal coast-head">
-      <p class="eyebrow">Activity hub &amp; transfers</p>
-      <h2 id="coast-h">Add the coast to <em>your stay.</em></h2>
+    <div class="tours-head reveal">
+      <h2 id="tours-h">Choose how you want to <em>meet Namibia.</em></h2>
+      <p class="lede">Eleven tours, from a morning market walk to an evening at our table. <span class="incl">Every tour includes pick-up.</span></p>
+    </div>
+    <ul class="chips" aria-label="Filter tours">
+      <li><button class="chip" type="button" data-filter="all" aria-pressed="true">All tours</button></li>
+      <li><button class="chip" type="button" data-filter="township" aria-pressed="false">Township life</button></li>
+      <li><button class="chip" type="button" data-filter="food" aria-pressed="false">Food</button></li>
+      <li><button class="chip" type="button" data-filter="after-dark" aria-pressed="false">After dark</button></li>
+      <li><button class="chip" type="button" data-filter="coast" aria-pressed="false">Coast &amp; desert</button></li>
+      <li><button class="chip" type="button" data-filter="cruise" aria-pressed="false">Cruise guests</button></li>
+    </ul>
+    <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
+    <ul class="tour-grid">
+      <li class="tour reveal" data-cats="township food">
+        <div class="tour-ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 33vw, (min-width:700px) 50vw, 100vw" alt="Colourful historic buildings and palm trees in Swakopmund"></div>
+        <p class="tag">Township life</p>
+        <h3>Mondesa Cultural Township Tour</h3>
+        <p class="line">Nine stops in three hours: the market, a school, the women’s arts centre and the DRC settlement, then lunch at our table.</p>
+        <div class="tour-foot"><span class="when">3 hrs · 10:00 or 15:00</span><span class="price">N$900<small> pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Mondesa Cultural Township Tour" aria-label="Reserve: Mondesa Cultural Township Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+      <li class="tour reveal" data-cats="township after-dark">
+        <div class="tour-ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1592654366054-3edfaf6caca1?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1592654366054-3edfaf6caca1?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1592654366054-3edfaf6caca1?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1592654366054-3edfaf6caca1?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 33vw, (min-width:700px) 50vw, 100vw" alt="Waves breaking by the Swakopmund jetty at sunset"></div>
+        <p class="tag">After dark</p>
+        <h3>Mondesa by Night</h3>
+        <p class="line">Mondesa in the evening, for guests who spend their days in the dunes.</p>
+        <div class="tour-foot"><span class="when">3 to 4 hrs · 17:00 or 17:30</span><span class="price">N$1,000<small> pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Mondesa by Night" aria-label="Reserve: Mondesa by Night">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+      <li class="tour reveal" data-cats="food township">
+        <div class="tour-ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 33vw, (min-width:700px) 50vw, 100vw" alt="Food frying over an open fire at an outdoor market"></div>
+        <p class="tag">Food</p>
+        <h3>Traditional Township Cooking Experience</h3>
+        <p class="line">Learn the dishes we serve at Hafeni, from ombidi to mopane worms.</p>
+        <div class="tour-foot"><span class="when">3 hrs · 10:00 and 15:00</span><span class="price">N$1,100<small> pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Traditional Township Cooking Experience" aria-label="Reserve: Traditional Township Cooking Experience">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+      <li class="tour reveal" data-cats="coast">
+        <div class="tour-ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1693837996567-1ed7f5138cb2?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1693837996567-1ed7f5138cb2?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1693837996567-1ed7f5138cb2?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1693837996567-1ed7f5138cb2?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 33vw, (min-width:700px) 50vw, 100vw" alt="Namib dunes meeting the Atlantic coast"></div>
+        <p class="tag">Coast &amp; desert</p>
+        <h3>Topnaar Community Tour</h3>
+        <p class="line">The Topnaar have lived along the Kuiseb River, where the Namib meets the coast, for centuries.</p>
+        <div class="tour-foot"><span class="when">4 hrs · from 10:00</span><span class="price">N$1,600<small> pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Topnaar Community Tour" aria-label="Reserve: Topnaar Community Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+      <li class="tour reveal" data-cats="coast">
+        <div class="tour-ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1639402479720-fb4464582470?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1639402479720-fb4464582470?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1639402479720-fb4464582470?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1639402479720-fb4464582470?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 33vw, (min-width:700px) 50vw, 100vw" alt="Flamingos on the Walvis Bay lagoon"></div>
+        <p class="tag">Coast &amp; desert</p>
+        <h3>Walvis Bay Scenic Tour</h3>
+        <p class="line">Flamingos on the lagoon, the harbour, and the town between them.</p>
+        <div class="tour-foot"><span class="when">Min. 2 guests</span><span class="price">N$1,500<small> pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Walvis Bay Scenic Tour" aria-label="Reserve: Walvis Bay Scenic Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+      <li class="tour reveal" data-cats="cruise township">
+        <div class="tour-ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1591375458792-2bebe9defd19?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1591375458792-2bebe9defd19?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1591375458792-2bebe9defd19?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1591375458792-2bebe9defd19?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 33vw, (min-width:700px) 50vw, 100vw" alt="Aerial view of a harbour and town on the Namibian coast"></div>
+        <p class="tag">Cruise guests</p>
+        <h3>Cruise Liner Cultural Tours</h3>
+        <p class="line">Built around your ship’s hours, from the quay and back again.</p>
+        <div class="tour-foot"><span class="when">4 to 6 hrs</span><span class="price">N$1,400<small> pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Cruise Liner Cultural Tours" aria-label="Reserve: Cruise Liner Cultural Tours">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+    </ul>
+    <div class="ask">
+      <div class="ask-head reveal"><h3>Also on request</h3><p>Prices and times on request.</p></div>
+      <ul class="ask-list">
+      <li class="ask-row reveal" data-cats="food after-dark township">
+        <h3>Traditional Dinner in the Township</h3>
+        <p class="line">Supper at Hafeni: a traditional meal, local drinks, and young performers from Mondesa.</p>
+        <a class="btn ghost" href="#reserve" data-tour="Traditional Dinner in the Township" aria-label="Ask about: Traditional Dinner in the Township">Ask us <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+      <li class="ask-row reveal" data-cats="culture">
+        <h3>Nomadic Himba Cultural Tour</h3>
+        <p class="line">Meet Himba hosts and the traditions of Namibia’s north-west.</p>
+        <a class="btn ghost" href="#reserve" data-tour="Nomadic Himba Cultural Tour" aria-label="Ask about: Nomadic Himba Cultural Tour">Ask us <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+      <li class="ask-row reveal" data-cats="township">
+        <h3>Mondesa Township Bicycle Tour</h3>
+        <p class="line">The Mondesa route by bike: slower than the van, quicker than walking.</p>
+        <a class="btn ghost" href="#reserve" data-tour="Mondesa Township Bicycle Tour" aria-label="Ask about: Mondesa Township Bicycle Tour">Ask us <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+      <li class="ask-row reveal" data-cats="culture">
+        <h3>Historic City Tour</h3>
+        <p class="line">Swakopmund’s German-era buildings, and who built them.</p>
+        <a class="btn ghost" href="#reserve" data-tour="Historic City Tour" aria-label="Ask about: Historic City Tour">Ask us <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+      <li class="ask-row reveal" data-cats="township">
+        <h3>Windhoek Katutura Township Tour</h3>
+        <p class="line">Its name means “the place where people do not want to live”. Today it is Windhoek’s largest township.</p>
+        <a class="btn ghost" href="#reserve" data-tour="Windhoek Katutura Township Tour" aria-label="Ask about: Windhoek Katutura Township Tour">Ask us <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </li>
+      </ul>
+    </div>
+    <div class="ask-more reveal">
+      <p>Can’t choose? <em>Ask us.</em></p>
+      <a class="btn" href="https://wa.me/264812773074?text=Hello%20Hafeni%20Tours%2C%20I%20have%20a%20question%20about%20your%20tours." target="_blank" rel="noopener">Ask on WhatsApp <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<figure class="bleed" style="margin:0">
+  <img loading="lazy" decoding="async" width="1400" height="933" src="https://images.unsplash.com/photo-1693837996567-1ed7f5138cb2?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1693837996567-1ed7f5138cb2?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1693837996567-1ed7f5138cb2?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1693837996567-1ed7f5138cb2?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="100vw" alt="Namib dunes meeting the Atlantic coast">
+  <figcaption>Where the Namib meets the Atlantic, south of Walvis Bay.</figcaption>
+</figure>
+
+<!-- Coast & transfers -->
+<section class="section" id="coast" aria-labelledby="coast-h" style="background:var(--sand-2)">
+  <div class="wrap">
+    <div class="coast-head reveal">
+      <div>
+        <p class="eyebrow">Activity hub &amp; transfers</p>
+        <h2 id="coast-h">Add the coast to <em>your stay.</em></h2>
+      </div>
     </div>
     <div class="coast-grid">
-      <div class="bezel transfers reveal"><div class="core">
-        <h3>Transfers</h3>
-        <p class="sub">One-way, per person</p>
+      <div class="reveal">
+        <div class="table-h"><h3>Transfers</h3><span>One-way, per person</span></div>
         <ul class="rows">
           <li><span>Swakopmund to Walvis Bay</span><span class="price">N$350</span></li>
           <li><span>Swakopmund to Walvis Bay Airport</span><span class="price">N$450</span></li>
           <li><span>Walvis Bay Airport to Walvis Bay</span><span class="price">N$300</span></li>
         </ul>
         <p class="note">Shuttle hire on request.</p>
-      </div></div>
-      <div class="bezel exc reveal"><div class="core">
-        <div class="exc-head"><span>Excursions</span><span>Adult, from</span></div>
+      </div>
+      <div class="reveal">
+        <div class="table-h"><h3>Excursions</h3><span>Adult, from</span></div>
         <ul class="rows">
-          <li><span>Sandwich Harbour <span class="meta">half day</span></span><span class="price">N$2,530</span></li>
-          <li><span>Sandwich Harbour <span class="meta">full day</span></span><span class="price">N$2,760</span></li>
+          <li><span>Sandwich Harbour <span class=meta>half day</span></span><span class="price">N$2,530</span></li>
+          <li><span>Sandwich Harbour <span class=meta>full day</span></span><span class="price">N$2,760</span></li>
           <li><span>Kayaking</span><span class="price">N$1,100</span></li>
           <li><span>Boat cruise</span><span class="price">N$1,200</span></li>
-          <li><span>Moon Landscape <span class="meta">3 hrs</span></span><span class="price">N$1,600</span></li>
-          <li><span>Quad biking <span class="meta">1 hr</span></span><span class="price">N$550</span></li>
-          <li><span>Camel ride <span class="meta">30 min</span></span><span class="price">N$350</span></li>
+          <li><span>Moon Landscape <span class=meta>3 hrs</span></span><span class="price">N$1,600</span></li>
+          <li><span>Quad biking <span class=meta>1 hr</span></span><span class="price">N$550</span></li>
+          <li><span>Camel ride <span class=meta>30 min</span></span><span class="price">N$350</span></li>
           <li><span>Cape Cross &amp; Dead Sea</span><span class="price">N$2,760</span></li>
           <li><span>Skeleton Coast</span><span class="price">N$3,390</span></li>
           <li><span>Spitzkoppe</span><span class="price">N$3,700</span></li>
-          <li><span>Sossusvlei <span class="meta">day trip</span></span><span class="price">N$7,500</span></li>
+          <li><span>Sossusvlei <span class=meta>day trip</span></span><span class="price">N$7,500</span></li>
         </ul>
-      </div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ===== 9. Partners (TODO: confirm with owner; logos pending) ===== -->
+<!-- Partners (to confirm with the owner; logos pending) -->
 <section class="partners" aria-label="Travel partners">
   <div class="wrap">
     <p>Trusted by travel partners</p>
-    <ul>
-      <li>Ultimate Safaris</li>
-      <li>G Adventures</li>
-      <li>Pack Safari</li>
-    </ul>
+    <ul><li>Ultimate Safaris</li><li>G Adventures</li><li>Pack Safari</li></ul>
   </div>
 </section>
 
-<!-- ===== 10. Reserve ===== -->
-<section class="section" id="reserve" aria-labelledby="res-h">
+<!-- Reserve -->
+<section class="section dark" id="reserve" aria-labelledby="res-h">
   <div class="wrap">
-    <div class="reveal">
-      <h2 id="res-h">Tell us when. <em>We'll do the rest.</em></h2>
-    </div>
+    <h2 id="res-h" class="reveal">Tell us when. <em>We’ll do the rest.</em></h2>
     <div class="reserve-grid">
       <div class="reveal">
-        <p class="lede">Send your dates and we'll confirm on WhatsApp. Or call, or write; whichever suits you.</p>
-        <ul class="contacts" style="margin-top:32px">
+        <p class="lede">Send your dates and we’ll confirm on WhatsApp. Or call, or write; whichever suits you.</p>
+        <ul class="contacts">
           <li><a href="tel:+264812773074"><span class="k">Mobile</span>+264 81 277 3074</a></li>
           <li><a href="tel:+26464400731"><span class="k">Office</span>+264 64 400 731</a></li>
           <li><a href="mailto:info@hafenitoursnam.com"><span class="k">Email</span>info@hafenitoursnam.com</a></li>
           <li><a href="mailto:hafenitours@gmail.com"><span class="k">Email</span>hafenitours@gmail.com</a></li>
-          <li class="plain"><span class="k" style="color:var(--muted-d);font-size:12px;letter-spacing:.14em;text-transform:uppercase;width:64px">Social</span>Hafeni Tourism Group on Facebook &amp; Instagram</li>
+          <li class="plain"><span class="k">Social</span>Hafeni Tourism Group on Facebook &amp; Instagram</li>
         </ul>
       </div>
-      <form class="bezel reveal" id="reserve-form" novalidate>
-        <div class="core">
-          <div class="field">
-            <label for="f-name">Your name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="First and last name">
-          </div>
-          <div class="field">
-            <label for="f-tour">Tour</label>
-            <select id="f-tour" name="tour" required>
-              <option>Mondesa Cultural Township Tour</option>
-              <option>Mondesa by Night</option>
-              <option>Traditional Township Cooking Experience</option>
-              <option>Topnaar Community Tour</option>
-              <option>Walvis Bay Scenic Tour</option>
-              <option>Cruise Liner Cultural Tours</option>
-              <option>Traditional Dinner in the Township</option>
-              <option>Nomadic Himba Cultural Tour</option>
-              <option>Mondesa Township Bicycle Tour</option>
-              <option>Historic City Tour</option>
-              <option>Windhoek Katutura Township Tour</option>
-              <option>Transfer</option>
-              <option>Coastal excursion</option>
-              <option>Something else</option>
-            </select>
-          </div>
-          <div class="row2">
-            <div class="field">
-              <label for="f-date">Date</label>
-              <input id="f-date" name="date" type="date" required>
-            </div>
-            <div class="field">
-              <label for="f-guests">Guests</label>
-              <input id="f-guests" name="guests" type="number" inputmode="numeric" min="1" max="60" value="2" required>
-            </div>
-          </div>
-          <div class="field">
-            <label for="f-msg">Message <span style="opacity:.6">(optional)</span></label>
-            <textarea id="f-msg" name="message" placeholder="Pick-up hotel, dietary needs, preferred start time…"></textarea>
-          </div>
-          <div class="btns" style="align-items:center">
-            <button class="btn" type="submit">Send on WhatsApp <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></button>
-            <p class="form-note" id="form-note" role="status">Opens WhatsApp with your request written out.</p>
-          </div>
+      <form class="form reveal" id="reserve-form" novalidate>
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required placeholder="First and last name"></div>
+        <div class="field"><label for="f-tour">Tour</label>
+          <select id="f-tour" name="tour" required>
+            <option>Mondesa Cultural Township Tour</option>
+            <option>Mondesa by Night</option>
+            <option>Traditional Township Cooking Experience</option>
+            <option>Topnaar Community Tour</option>
+            <option>Walvis Bay Scenic Tour</option>
+            <option>Cruise Liner Cultural Tours</option>
+            <option>Traditional Dinner in the Township</option>
+            <option>Nomadic Himba Cultural Tour</option>
+            <option>Mondesa Township Bicycle Tour</option>
+            <option>Historic City Tour</option>
+            <option>Windhoek Katutura Township Tour</option>
+            <option>Transfer</option>
+            <option>Coastal excursion</option>
+            <option>Something else</option>
+          </select></div>
+        <div class="row2">
+          <div class="field"><label for="f-date">Date</label><input id="f-date" name="date" type="date" required></div>
+          <div class="field"><label for="f-guests">Guests</label><input id="f-guests" name="guests" type="number" inputmode="numeric" min="1" max="60" value="2" required></div>
+        </div>
+        <div class="field"><label for="f-msg">Message <span style="opacity:.7">(optional)</span></label><textarea id="f-msg" name="message" placeholder="Pick-up address, dietary needs, preferred start time…"></textarea></div>
+        <div class="btns" style="align-items:center">
+          <button class="btn" type="submit">Send on WhatsApp <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></button>
+          <p class="form-note" id="form-note" role="status">Opens WhatsApp with your request written out.</p>
         </div>
       </form>
     </div>
@@ -771,7 +716,6 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
 
 </main>
 
-<!-- ===== 11. Footer ===== -->
 <footer>
   <div class="wrap">
     <div class="foot-mark" aria-label="Hafeni">
@@ -781,7 +725,7 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
     <p class="foot-tag">Cultural tours · Namibia</p>
     <div class="foot-cols">
       <div><h4>Tours</h4><ul>
-        <li><a href="#tours">Mondesa Cultural Township Tour</a></li>
+        <li><a href="#mondesa">Mondesa Cultural Township Tour</a></li>
         <li><a href="#tours">Mondesa by Night</a></li>
         <li><a href="#tours">Township Cooking Experience</a></li>
         <li><a href="#tours">All tours</a></li>
@@ -816,14 +760,13 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Hero settle
   const hero = document.querySelector('.hero');
   const heroImg = hero && hero.querySelector('img');
   const settle = () => requestAnimationFrame(() => hero.classList.add('ready'));
   if (heroImg) heroImg.complete ? settle() : heroImg.addEventListener('load', settle, { once: true });
 
-  // Reveal on view
-  const els = document.querySelectorAll('.reveal');
+  // Reveal on view (text, photo breaks and stops)
+  const els = document.querySelectorAll('.reveal, .bleed, .stop');
   if (reduce || !('IntersectionObserver' in window)) {
     els.forEach(el => el.classList.add('in'));
   } else {
@@ -852,50 +795,31 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
   });
   matchMedia('(min-width:1000px)').addEventListener('change', (m) => { if (m.matches) setMenu(false); });
 
-  // Carousel
-  const track = document.getElementById('stops');
-  const btns = document.querySelectorAll('.car-ctrl .icon-btn');
-  const step = () => { const s = track.querySelector('.stop'); return s ? s.getBoundingClientRect().width + 16 : 300; };
-  const go = (dir) => track.scrollBy({ left: dir * step(), behavior: reduce ? 'auto' : 'smooth' });
-  btns.forEach(b => b.addEventListener('click', () => go(+b.dataset.dir)));
-  track.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
-  });
-  const ends = () => {
-    const max = track.scrollWidth - track.clientWidth - 2;
-    btns[0].disabled = track.scrollLeft <= 2;
-    btns[1].disabled = track.scrollLeft >= max;
-  };
-  track.addEventListener('scrollend', ends);
-  track.addEventListener('scroll', () => { clearTimeout(track._t); track._t = setTimeout(ends, 120); }, { passive: true });
-  ends();
-
-
   // Tour filter
-  const chipsEl = document.querySelectorAll('.chip');
-  const tourItems = document.querySelectorAll('.bento > li');
+  const chips = document.querySelectorAll('.chip');
+  const items = document.querySelectorAll('.tour, .ask-row');
   const status = document.getElementById('filter-status');
-  chipsEl.forEach(c => c.addEventListener('click', () => {
+  const askBlock = document.querySelector('.ask');
+  chips.forEach(c => c.addEventListener('click', () => {
     const f = c.dataset.filter;
-    chipsEl.forEach(x => x.setAttribute('aria-pressed', x === c));
-    let n = 0;
-    tourItems.forEach(li => {
-      const show = f === 'all' || li.dataset.cats === 'all' || li.dataset.cats.split(' ').includes(f);
+    chips.forEach(x => x.setAttribute('aria-pressed', x === c));
+    let n = 0, asks = 0;
+    items.forEach(li => {
+      const show = f === 'all' || li.dataset.cats.split(' ').includes(f);
       li.hidden = !show;
-      if (show) { li.classList.add('in'); if (li.dataset.cats !== 'all') n++; }
+      if (show) { li.classList.add('in'); n++; if (li.classList.contains('ask-row')) asks++; }
     });
+    askBlock.hidden = asks === 0;
     status.textContent = n + (n === 1 ? ' tour' : ' tours') + ' shown';
   }));
 
-  // Preselect tour from "Reserve" buttons
+  // Reserve buttons pre-select the tour
   const tourSel = document.getElementById('f-tour');
   document.querySelectorAll('[data-tour]').forEach(a => a.addEventListener('click', () => {
     const opt = [...tourSel.options].find(o => o.text === a.dataset.tour);
     if (opt) tourSel.value = opt.value;
   }));
 
-  // Date: not in the past
   const date = document.getElementById('f-date');
   const t = new Date(); t.setMinutes(t.getMinutes() - t.getTimezoneOffset());
   date.min = t.toISOString().slice(0, 10);
@@ -914,14 +838,8 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
     }
     const d = new Date(f.get('date') + 'T12:00:00');
     const when = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-    const lines = [
-      'Hello Hafeni Tours, I would like to make a booking request.',
-      '',
-      'Name: ' + name,
-      'Tour: ' + f.get('tour'),
-      'Date: ' + when,
-      'Guests: ' + f.get('guests'),
-    ];
+    const lines = ['Hello Hafeni Tours, I would like to make a booking request.', '',
+      'Name: ' + name, 'Tour: ' + f.get('tour'), 'Date: ' + when, 'Guests: ' + f.get('guests')];
     const msg = (f.get('message') || '').trim();
     if (msg) lines.push('', 'Message: ' + msg);
     window.open('https://wa.me/264812773074?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
