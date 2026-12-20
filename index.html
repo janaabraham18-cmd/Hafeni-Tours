@@ -48,7 +48,7 @@ h3{font-size:clamp(28px, 3vw, 40px); line-height:1.08}
 p,li{text-wrap:pretty}
 p{margin:0}
 em{font-style:italic; color:var(--ochre-deep)}
-.dark em,.stop.feature em{color:var(--ochre)}
+.dark em{color:var(--ochre)}
 .wrap{width:100%; max-width:var(--max); margin-inline:auto; padding-inline:var(--pad)}
 .section{padding-block:clamp(96px, 13vw, 184px); position:relative}
 .eyebrow{display:inline-flex; align-items:center; gap:12px; font:500 12px/1 var(--sans); letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:28px}
@@ -73,9 +73,9 @@ em{font-style:italic; color:var(--ochre-deep)}
 .btn:hover .arr svg{transform:translate(2px,-2px)}
 .btn.ghost{--bg:transparent; --fg:var(--char); box-shadow:inset 0 0 0 1px rgba(30,28,26,.28)}
 .btn.ghost:hover{--bg:rgba(30,28,26,.06)}
-.dark .btn.ghost,.stop.feature .btn.ghost{--fg:var(--sand); box-shadow:inset 0 0 0 1px rgba(233,225,211,.34)}
-.dark .btn.ghost:hover,.stop.feature .btn.ghost:hover{--bg:rgba(233,225,211,.1)}
-.dark .btn.ghost .arr,.stop.feature .btn.ghost .arr{background:var(--sand); color:var(--char)}
+.dark .btn.ghost{--fg:var(--sand); box-shadow:inset 0 0 0 1px rgba(233,225,211,.34)}
+.dark .btn.ghost:hover{--bg:rgba(233,225,211,.1)}
+.dark .btn.ghost .arr{background:var(--sand); color:var(--char)}
 .btn.small{min-height:44px; padding-left:18px; font-size:15px}
 .btn.small .arr{width:34px; height:34px}
 .btns{display:flex; flex-wrap:wrap; gap:12px}
@@ -163,12 +163,11 @@ body.locked{overflow:hidden}
 .spec{display:flex; flex-wrap:wrap; gap:16px 48px; margin:0}
 .spec dt{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted-dune)}
 .spec dd{margin:6px 0 0; font-family:var(--serif); font-size:clamp(30px, 3.2vw, 44px); line-height:1}
-.intro-foot{display:flex; flex-wrap:wrap; gap:28px 48px; align-items:flex-end; justify-content:space-between; margin-top:56px; padding-top:28px; box-shadow:inset 0 1px 0 rgba(30,28,26,.16)}
 .stops{list-style:none; margin:0; padding:0}
 .stop-n{font-size:13px; letter-spacing:.14em; color:var(--muted)}
 .stop-n span{color:var(--ochre-ink); font-weight:500}
 .stop h3{font-size:clamp(33px, 4.5vw, 72px); margin:16px 0 20px}
-.stop p:not(.stop-n){font-size:clamp(17px, 1.5vw, 20px); font-weight:300; color:var(--muted); max-width:38ch}
+.stop p.place-line{font-size:clamp(17px, 1.5vw, 20px); font-weight:300; color:var(--muted); max-width:38ch}
 /* photo stops: image and text side by side, alternating */
 .stop.photo{display:grid; background:var(--sand-2)}
 .stop-media{position:relative; aspect-ratio:4/5; overflow:hidden; background:var(--dune)}
@@ -182,22 +181,22 @@ body.locked{overflow:hidden}
   .stop-media{aspect-ratio:auto}
   .stop.photo .stop-text{align-self:center; padding:72px clamp(48px, 6vw, 112px)}
 }
-/* type-only stops: one big numeral and the words */
-.stop.type{background:var(--sand); padding-block:clamp(88px, 14vw, 168px)}
-.stop.type.alt{background:var(--dune)}
-.stop.type.alt p:not(.stop-n),.stop.type.alt .stop-n{color:var(--muted-dune)}
-.stop.type.alt .stop-n span{color:var(--char)}
-.dune em{color:var(--ochre-ink)}
-.stop.type .stop-text{display:grid; gap:8px; align-items:end}
-.big-n{font-family:var(--serif); font-size:clamp(105px, 22.5vw, 285px); line-height:.78; letter-spacing:-.04em; color:var(--dune); margin-left:-.05em}
-.stop.type.alt .big-n{color:var(--sand)}
-@media (min-width:1000px){ .stop.type .stop-text{grid-template-columns:auto 1fr; gap:72px; min-height:56svh} }
-.stop.feature{background:var(--char); color:var(--sand)}
-.stop.feature .big-n{color:var(--ochre)}
-.stop.feature p:not(.stop-n){color:var(--muted-d)}
-.stop.feature .stop-n{color:var(--muted-d)}
-.stop.feature .stop-n span{color:var(--ochre)}
-.stop.feature .btn{margin-top:28px}
+/* destination text panels */
+.stop p.place-line{margin:0 0 28px}
+.place-meta{display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 20px; margin:0 0 28px; padding-top:20px; box-shadow:inset 0 1px 0 rgba(30,28,26,.16)}
+.place-meta .when{font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+.place-meta .price{font-size:34px}
+.place-meta .price small{font-family:var(--sans); font-size:13px; color:var(--muted)}
+.stop .spec{margin:0 0 32px; padding-top:20px; box-shadow:inset 0 1px 0 rgba(30,28,26,.16)}
+.stop .spec dt{color:var(--muted)}
+.stop.photo.alt{background:var(--dune)}
+.stop.alt .stop-n,.stop.alt p.place-line,.stop.alt .place-meta .when,.stop.alt .place-meta small{color:var(--muted-dune)}
+.stop.alt .stop-n span{color:var(--char)}
+.stop.photo.dark{background:var(--char); color:var(--sand)}
+.stop.dark .stop-n,.stop.dark p.place-line,.stop.dark .place-meta .when,.stop.dark .place-meta small{color:var(--muted-d)}
+.stop.dark .stop-n span{color:var(--ochre)}
+.stop.dark .place-meta .price{color:var(--sand)}
+.stop.dark .place-meta{box-shadow:inset 0 1px 0 rgba(233,225,211,.2)}
 
 /* ===== Restaurant ===== */
 .split{display:grid; background:var(--char); color:var(--sand)}
@@ -362,7 +361,7 @@ footer{background:var(--night); color:var(--sand); padding:clamp(72px, 10vw, 128
   <nav class="nav" aria-label="Main">
     <a class="brand" href="#top" aria-label="Hafeni Tours, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Hafeni</span></a>
     <ul class="nav-links">
-      <li><a href="#mondesa">A day in Mondesa</a></li>
+      <li><a href="#places">Where we go</a></li>
       <li><a href="#restaurant">Restaurant</a></li>
       <li><a href="#community">Community</a></li>
       <li><a href="#tours">Tours</a></li>
@@ -375,7 +374,7 @@ footer{background:var(--night); color:var(--sand); padding:clamp(72px, 10vw, 128
 
 <div class="menu" id="menu" aria-hidden="true">
   <ol>
-    <li><a href="#mondesa">A day in Mondesa</a></li>
+    <li><a href="#places">Where we go</a></li>
     <li><a href="#restaurant">Restaurant</a></li>
     <li><a href="#community">Community</a></li>
     <li><a href="#tours">Tours</a></li>
@@ -427,58 +426,51 @@ footer{background:var(--night); color:var(--sand); padding:clamp(72px, 10vw, 128
   <figcaption>Swakopmund, on the Atlantic edge of the Namib.</figcaption>
 </figure>
 
-<!-- A day in Mondesa -->
-<section class="section dune" id="mondesa" aria-labelledby="mondesa-h">
+<!-- Where we go -->
+<section class="section dune" id="places" aria-labelledby="places-h">
   <div class="wrap">
     <div class="mondesa-intro reveal">
       <div>
-        <p class="eyebrow">The Mondesa Cultural Township Tour</p>
-        <h2 id="mondesa-h">A morning <em>in Mondesa.</em></h2>
+        <p class="eyebrow">Where we go</p>
+        <h2 id="places-h">From township streets <em>to the dunes.</em></h2>
       </div>
-      <p class="lede">Nine stops, from pick-up to the last song.</p>
-    </div>
-    <div class="intro-foot reveal">
-      <dl class="spec">
-        <div><dt>Length</dt><dd>3 hours</dd></div>
-        <div><dt>Starts</dt><dd>10:00 or 15:00</dd></div>
-        <div><dt>Per person</dt><dd>N$900</dd></div>
-      </dl>
-      <a class="btn" href="#reserve" data-tour="Mondesa Cultural Township Tour">Reserve this tour <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      <p class="lede">Eight places, eight different days. Start in Mondesa, where we live, then go as far as the desert.</p>
     </div>
   </div>
 </section>
 
-<ol class="stops" aria-label="The nine stops of the Mondesa tour">
-  <li class="stop photo">
-    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1592654366365-ef1c15aedf0c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1592654366365-ef1c15aedf0c?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1592654366365-ef1c15aedf0c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1592654366365-ef1c15aedf0c?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="A palm-lined street in Swakopmund with dunes beyond"></div>
-    <div class="stop-text reveal"><p class="stop-n"><span>01</span> / 09</p><h3>Pick-up</h3><p>We collect you in Swakopmund at 10:00 or 15:00. Every tour includes pick-up.</p></div>
+<ol class="stops" aria-label="Destinations">
+  <li class="stop photo" id="mondesa">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1504053587917-5f214fde5be2?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1504053587917-5f214fde5be2?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1504053587917-5f214fde5be2?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1504053587917-5f214fde5be2?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="The Uhuru Bar, a small roadside bar with plastic chairs, in Swakopmund’s DRC settlement"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>01</span> / 08 · Swakopmund</p><h3>Mondesa &amp; the DRC</h3><p class="place-line">Our home ground. Nine stops in three hours: the market, a school, the women’s arts centre, the DRC settlement, lunch at Hafeni and young performers to close.</p><dl class="spec"><div><dt>Length</dt><dd>3 hours</dd></div><div><dt>Starts</dt><dd>10:00 or 15:00</dd></div><div><dt>Per person</dt><dd>N$900</dd></div></dl><a class="btn" href="#reserve" data-tour="Mondesa Cultural Township Tour" aria-label="Reserve: Mondesa Cultural Township Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
   </li>
-  <li class="stop type">
-    <div class="wrap stop-text reveal"><span class="big-n" aria-hidden="true">02</span><div><p class="stop-n"><span>02</span> / 09</p><h3>On the road</h3><p>A short drive out of the town centre. Your guide starts the story on the way.</p></div></div>
+  <li class="stop photo flip" id="walvis">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1705065277882-b0604ec13dca?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1705065277882-b0604ec13dca?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1705065277882-b0604ec13dca?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1705065277882-b0604ec13dca?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="A pelican swooping low over the water at Walvis Bay, with the town behind"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>02</span> / 08 · Walvis Bay</p><h3>The lagoon</h3><p class="place-line">Flamingos and pelicans on the lagoon, the harbour, and the town between them.</p><p class="place-meta"><span class="when">Min. 2 guests</span><span class="price">N$1,500<small> pp</small></span></p><a class="btn" href="#reserve" data-tour="Walvis Bay Scenic Tour" aria-label="Reserve: Walvis Bay Scenic Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
   </li>
-  <li class="stop photo">
-    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="Colourful historic buildings and palm trees in Swakopmund"></div>
-    <div class="stop-text reveal"><p class="stop-n"><span>03</span> / 09</p><h3>Arrival</h3><p>Mondesa was built in the early 1960s as housing for Black migrant workers under apartheid. Today it is home to people from all 14 of Namibia’s regions.</p></div>
+  <li class="stop photo dark" id="himba">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1658239827367-2a7ee4d5c4eb?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1658239827367-2a7ee4d5c4eb?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1658239827367-2a7ee4d5c4eb?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1658239827367-2a7ee4d5c4eb?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="A Himba woman with ochre-dressed hair and traditional jewellery"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>03</span> / 08 · Kunene, north-west</p><h3>Himba homesteads</h3><p class="place-line">Meet Himba hosts and the traditions of Namibia’s north-west.</p><p class="place-meta"><span class="when">On request</span><span class="price">Ask us</span></p><a class="btn" href="#reserve" data-tour="Nomadic Himba Cultural Tour" aria-label="Ask us: Nomadic Himba Cultural Tour">Ask us <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
   </li>
-  <li class="stop photo flip">
-    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="Food frying over an open fire at an outdoor market"></div>
-    <div class="stop-text reveal"><p class="stop-n"><span>04</span> / 09</p><h3>The market</h3><p>Fresh produce and street food, cooked over open fires.</p></div>
+  <li class="stop photo flip" id="sandwich">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1563985336376-568060942b80?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1563985336376-568060942b80?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1563985336376-568060942b80?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1563985336376-568060942b80?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="Orange dunes falling into the sea at Sandwich Harbour"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>04</span> / 08 · Namib-Naukluft Park</p><h3>Sandwich Harbour</h3><p class="place-line">Where the dunes run straight into the Atlantic, south of Walvis Bay.</p><p class="place-meta"><span class="when">Half or full day</span><span class="price">N$2,530<small> pp</small></span></p><a class="btn" href="#reserve" data-tour="Sandwich Harbour" aria-label="Reserve: Sandwich Harbour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
   </li>
-  <li class="stop type">
-    <div class="wrap stop-text reveal"><span class="big-n" aria-hidden="true">05</span><div><p class="stop-n"><span>05</span> / 09</p><h3>School visit</h3><p>We stop at a local school, one of those we support through our tourism network.</p></div></div>
+  <li class="stop photo alt" id="windhoek">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1740057419431-b0a488f7503c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1740057419431-b0a488f7503c?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1740057419431-b0a488f7503c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1740057419431-b0a488f7503c?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="Windhoek city centre on a clear day, with the Christuskirche on the left"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>05</span> / 08 · Windhoek</p><h3>Katutura</h3><p class="place-line">Its name means “the place where people do not want to live”. Today it is Windhoek’s largest township.</p><p class="place-meta"><span class="when">On request</span><span class="price">Ask us</span></p><a class="btn" href="#reserve" data-tour="Windhoek Katutura Township Tour" aria-label="Ask us: Windhoek Katutura Township Tour">Ask us <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
   </li>
-  <li class="stop type alt">
-    <div class="wrap stop-text reveal"><span class="big-n" aria-hidden="true">06</span><div><p class="stop-n"><span>06</span> / 09</p><h3>Women’s arts centre</h3><p>Crafts made and sold by women from the community.</p></div></div>
+  <li class="stop photo flip dark" id="spitzkoppe">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1711092047480-4382d9626abc?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1711092047480-4382d9626abc?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1711092047480-4382d9626abc?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1711092047480-4382d9626abc?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="The granite peak of Spitzkoppe above boulders and yellow grass"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>06</span> / 08 · Erongo</p><h3>Spitzkoppe</h3><p class="place-line">Granite peaks rising out of the plains, a day trip inland from the coast.</p><p class="place-meta"><span class="when">Day trip</span><span class="price">N$3,700<small> pp</small></span></p><a class="btn" href="#reserve" data-tour="Spitzkoppe" aria-label="Reserve: Spitzkoppe">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
   </li>
-  <li class="stop type">
-    <div class="wrap stop-text reveal"><span class="big-n" aria-hidden="true">07</span><div><p class="stop-n"><span>07</span> / 09</p><h3>DRC settlement</h3><p>The Democratic Resettlement Community: Swakopmund’s informal settlement, and the part of town most visitors never see.</p></div></div>
+  <li class="stop photo" id="skeleton">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1551176968-bf1e434355f6?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1551176968-bf1e434355f6?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1551176968-bf1e434355f6?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1551176968-bf1e434355f6?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="The rusted wreck of the Zeila fishing trawler in the surf on the Skeleton Coast"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>07</span> / 08 · North of Swakopmund</p><h3>The Skeleton Coast</h3><p class="place-line">Fog, wrecks and a long empty shore. The Zeila trawler has sat in the surf here since 2008.</p><p class="place-meta"><span class="when">Day trip</span><span class="price">N$3,390<small> pp</small></span></p><a class="btn" href="#reserve" data-tour="Skeleton Coast" aria-label="Reserve: Skeleton Coast">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
   </li>
-  <li class="stop type feature">
-    <div class="wrap stop-text reveal"><span class="big-n" aria-hidden="true">08</span><div><p class="stop-n"><span>08</span> / 09</p><h3>Lunch at Hafeni</h3><p>A traditional meal at our own restaurant. More about the table below.</p><a class="btn ghost" href="#restaurant">The restaurant <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div></div>
-  </li>
-  <li class="stop photo">
-    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="Dancers in traditional dress performing outdoors"></div>
-    <div class="stop-text reveal"><p class="stop-n"><span>09</span> / 09</p><h3>Performance</h3><p>Young performers from Mondesa close the morning with song and dance.</p></div>
+  <li class="stop photo flip alt" id="sossusvlei">
+    <div class="stop-media"><img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1559160581-44bd4222d397?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1559160581-44bd4222d397?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1559160581-44bd4222d397?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1559160581-44bd4222d397?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 55vw, 100vw" alt="Dead trees on the white clay pan of Deadvlei beneath red dunes"></div>
+    <div class="stop-text reveal"><p class="stop-n"><span>08</span> / 08 · Namib Desert</p><h3>Sossusvlei</h3><p class="place-line">Red dunes and the dead camel-thorn trees of Deadvlei, in one long day.</p><p class="place-meta"><span class="when">Day trip</span><span class="price">N$7,500<small> pp</small></span></p><a class="btn" href="#reserve" data-tour="Sossusvlei" aria-label="Reserve: Sossusvlei">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
   </li>
 </ol>
 
@@ -703,6 +695,10 @@ footer{background:var(--night); color:var(--sand); padding:clamp(72px, 10vw, 128
             <option>Mondesa Township Bicycle Tour</option>
             <option>Historic City Tour</option>
             <option>Windhoek Katutura Township Tour</option>
+            <option>Sandwich Harbour</option>
+            <option>Skeleton Coast</option>
+            <option>Spitzkoppe</option>
+            <option>Sossusvlei</option>
             <option>Transfer</option>
             <option>Coastal excursion</option>
             <option>Something else</option>
@@ -757,7 +753,7 @@ footer{background:var(--night); color:var(--sand); padding:clamp(72px, 10vw, 128
     </div>
     <div class="foot-base">
       <p>© 2027 Hafeni Tourism Group</p>
-      <p>Photos on <a href="https://unsplash.com" rel="noopener">Unsplash</a> by Christian Weiss, Birger Strahl, Grant Durr, Emmanuel Offei, Datingscout, David Lartey, Andrew Svk and Femoree.</p>
+      <p>Photos on <a href="https://unsplash.com" rel="noopener">Unsplash</a> by Christian Weiss, Birger Strahl, Grant Durr, Anqi Lu, Colin Watts, Sergi Ferrete, Peinge Nakale, m_oros, Sam Power, Ashim D’Silva, Emmanuel Offei, Datingscout, David Lartey, Andrew Svk and Femoree.</p>
       <p>Design concept by TheOnePercent1%</p>
     </div>
   </div>
