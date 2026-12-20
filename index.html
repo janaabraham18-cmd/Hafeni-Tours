@@ -139,24 +139,37 @@ body.locked{overflow:hidden}
 .facts li{padding:14px 0; box-shadow:inset 0 1px 0 rgba(30,28,26,.16); font-size:15px; color:var(--muted)}
 .hero-credit{position:absolute; right:16px; bottom:14px; font-size:12px; letter-spacing:.04em; color:#F3EEE5; text-shadow:0 1px 8px rgba(0,0,0,.4)}
 @media (min-width:1000px){
-  .hero{grid-template-columns:7fr 5fr; height:100svh; min-height:760px; max-height:1100px}
+  .hero{grid-template-columns:1fr 1fr; height:100svh; min-height:760px; max-height:1100px}
   .hero-media{order:2; aspect-ratio:auto; max-height:none; height:100%}
-  .hero-copy{padding:132px clamp(40px, 5vw, 96px) 56px max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad)))}
+  .hero-copy{padding:132px clamp(48px, 6vw, 112px) 56px}
   .hero h1{font-size:clamp(48px, 5.18vw, 93px); max-width:12.5ch}
   .facts{margin-top:48px}
   .facts{grid-template-columns:repeat(3,1fr); gap:24px}
 }
 
 /* ===== About ===== */
-.about h2{font-size:clamp(33px, 5.25vw, 90px); max-width:17ch}
-.about-body{display:grid; gap:48px; margin-top:56px}
-@media (min-width:1000px){ .about-body{grid-template-columns:4fr 8fr; gap:64px; margin-top:96px} .about-body .lede{grid-column:2; font-size:22px; max-width:40ch; color:var(--char)} .about-body .pillars{grid-column:1 / -1} }
+/* About: photo and text halves, same height, same 50/50 grid as the destinations */
+.about{display:grid; background:var(--dune)}
+.about-media{position:relative; margin:0; aspect-ratio:4/5; overflow:hidden; background:var(--char)}
+.about-media img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:42% 50%}
+.about-media figcaption{position:absolute; left:0; right:0; bottom:0; padding:28px var(--pad); color:var(--sand); font-size:14px; letter-spacing:.04em; background:linear-gradient(0deg, rgba(30,28,26,.62), transparent)}
+.about-body{display:flex; flex-direction:column; justify-content:center; gap:28px; padding:56px var(--pad) 72px}
+.about-body .eyebrow{margin-bottom:0}
+.about h2{font-size:clamp(33px, 3.5vw, 58px); max-width:17ch}
+.about-body .lede{color:var(--char); max-width:44ch}
+.about-body .pillars{margin-top:12px}
+@media (min-width:1000px){
+  .about{grid-template-columns:1fr 1fr; min-height:var(--row-h)}
+  .about-media{aspect-ratio:auto}
+  .about-media figcaption{padding:28px clamp(48px, 6vw, 112px)}
+  .about-body{padding:72px clamp(48px, 6vw, 112px)}
+}
 .pillars{display:grid; grid-template-columns:1fr 1fr; list-style:none; margin:0; padding:0; box-shadow:inset 0 1px 0 rgba(30,28,26,.18)}
 .pillars li{display:flex; align-items:center; gap:14px; padding:22px 0; box-shadow:inset 0 -1px 0 rgba(30,28,26,.12)}
 .pillars svg{width:28px; height:28px; flex:none; color:var(--char)}
 .pillars .y{color:var(--ochre)}
 .pillars h3{font-size:clamp(22px, 2.2vw, 30px)}
-@media (min-width:1000px){ .pillars{grid-template-columns:repeat(4,1fr)} .pillars li{padding:28px 24px 28px 0} }
+@media (min-width:1000px){ .pillars li{padding:24px 24px 24px 0} }
 
 /* ===== Full-bleed photo breaks ===== */
 .bleed{position:relative; height:clamp(420px, 78svh, 860px); overflow:hidden; background:var(--char)}
@@ -423,18 +436,22 @@ footer{background:var(--night); color:var(--sand); padding:clamp(72px, 10vw, 128
 </section>
 
 <!-- About -->
-<section class="section about" id="about" aria-labelledby="about-h">
-  <div class="wrap">
-    <h2 id="about-h" class="reveal">Namibia’s stories are best told <em>in the townships, at the table,</em> by the people who live them.</h2>
-    <div class="about-body">
-      <p class="lede reveal">Hafeni Tourism Group is based in Swakopmund. Our township tours bring together Namibia’s history, culture, art and food, on community routes well away from the usual tourist trail.</p>
-      <ul class="pillars">
-        <li class="reveal"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="9" r="4"/><circle class="y" cx="24" cy="9" r="4" fill="currentColor" stroke="none"/><path d="M6 30v-8a7 7 0 0 1 14 0v8M20 22a6 6 0 0 1 10 4.5V30"/></svg> <h3>Local guides</h3></li>
-        <li class="reveal"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 30s-11-6.5-11-14a6 6 0 0 1 11-3.3A6 6 0 0 1 29 16c0 7.5-11 14-11 14z"/><circle class="y" cx="18" cy="16" r="2.5" fill="currentColor" stroke="none"/></svg> <h3>Made personal</h3></li>
-        <li class="reveal"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 28C8 15 16 8 29 7c0 13-7 21-19 21"/><path d="M8 28l11-11"/><circle class="y" cx="25" cy="11" r="2.5" fill="currentColor" stroke="none"/></svg> <h3>Eco-friendly</h3></li>
-        <li class="reveal"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19h26a13 13 0 0 1-26 0z"/><path d="M14 13c0-2 2-2 2-4M20 13c0-2 2-2 2-4"/><circle class="y" cx="18" cy="23" r="2.5" fill="currentColor" stroke="none"/></svg> <h3>Local food</h3></li>
-      </ul>
-    </div>
+<section class="about" id="about" aria-labelledby="about-h">
+  <!-- Placeholder photo (Unsplash, a dance gathering in Rundu). Swap in Hafeni's own group photo when one is available. -->
+  <figure class="about-media unveil">
+    <img loading="lazy" decoding="async" width="1400" height="1750" src="https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 50vw, 100vw" alt="Dancers and drummers gathered under the trees for a traditional dance in Rundu, Kavango">
+    <figcaption>A traditional dance gathering in Rundu, Kavango.</figcaption>
+  </figure>
+  <div class="about-body seq">
+    <p class="eyebrow">About Hafeni</p>
+    <h2 id="about-h">Namibia’s stories are best told <em>in the townships, at the table,</em> by the people who live them.</h2>
+    <p class="lede">Hafeni Tourism Group is based in Swakopmund. Our township tours bring together Namibia’s history, culture, art and food, on community routes well away from the usual tourist trail.</p>
+    <ul class="pillars">
+      <li><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="9" r="4"/><circle class="y" cx="24" cy="9" r="4" fill="currentColor" stroke="none"/><path d="M6 30v-8a7 7 0 0 1 14 0v8M20 22a6 6 0 0 1 10 4.5V30"/></svg> <h3>Local guides</h3></li>
+      <li><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 30s-11-6.5-11-14a6 6 0 0 1 11-3.3A6 6 0 0 1 29 16c0 7.5-11 14-11 14z"/><circle class="y" cx="18" cy="16" r="2.5" fill="currentColor" stroke="none"/></svg> <h3>Made personal</h3></li>
+      <li><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 28C8 15 16 8 29 7c0 13-7 21-19 21"/><path d="M8 28l11-11"/><circle class="y" cx="25" cy="11" r="2.5" fill="currentColor" stroke="none"/></svg> <h3>Eco-friendly</h3></li>
+      <li><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19h26a13 13 0 0 1-26 0z"/><path d="M14 13c0-2 2-2 2-4M20 13c0-2 2-2 2-4"/><circle class="y" cx="18" cy="23" r="2.5" fill="currentColor" stroke="none"/></svg> <h3>Local food</h3></li>
+    </ul>
   </div>
 </section>
 
