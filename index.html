@@ -13,7 +13,7 @@
 <meta property="og:title" content="Hafeni Tours | Cultural township tours in Swakopmund, Namibia">
 <meta property="og:description" content="Cultural tours led by Namibian guides, through the grassroots communities most visitors never get to see.">
 <meta property="og:url" content="https://hafenitoursnam.com/">
-<meta property="og:image" content="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80&amp;h=630">
+<meta property="og:image" content="https://images.unsplash.com/photo-1696518792391-401178ca874f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80&amp;h=630&amp;crop=faces">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1696518792391-401178ca874f?auto=format&amp;fit=crop&amp;w=1400&amp;q=80">
 <style>
 :root{
   --sand:#E9E1D3; --sand-2:#F3EEE5; --dune:#D6C7AE;
@@ -49,7 +49,6 @@ p,li{text-wrap:pretty}
 p{margin:0}
 em{font-style:italic; color:var(--ochre-deep)}
 .dark em,.stop.feature em{color:var(--ochre)}
-.hero em{color:inherit}
 .wrap{width:100%; max-width:var(--max); margin-inline:auto; padding-inline:var(--pad)}
 .section{padding-block:clamp(96px, 13vw, 184px); position:relative}
 .eyebrow{display:inline-flex; align-items:center; gap:12px; font:500 12px/1 var(--sans); letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:28px}
@@ -74,9 +73,9 @@ em{font-style:italic; color:var(--ochre-deep)}
 .btn:hover .arr svg{transform:translate(2px,-2px)}
 .btn.ghost{--bg:transparent; --fg:var(--char); box-shadow:inset 0 0 0 1px rgba(30,28,26,.28)}
 .btn.ghost:hover{--bg:rgba(30,28,26,.06)}
-.dark .btn.ghost,.hero .btn.ghost,.stop.feature .btn.ghost{--fg:var(--sand); box-shadow:inset 0 0 0 1px rgba(233,225,211,.34)}
-.dark .btn.ghost:hover,.hero .btn.ghost:hover,.stop.feature .btn.ghost:hover{--bg:rgba(233,225,211,.1)}
-.dark .btn.ghost .arr,.hero .btn.ghost .arr,.stop.feature .btn.ghost .arr{background:var(--sand); color:var(--char)}
+.dark .btn.ghost,.stop.feature .btn.ghost{--fg:var(--sand); box-shadow:inset 0 0 0 1px rgba(233,225,211,.34)}
+.dark .btn.ghost:hover,.stop.feature .btn.ghost:hover{--bg:rgba(233,225,211,.1)}
+.dark .btn.ghost .arr,.stop.feature .btn.ghost .arr{background:var(--sand); color:var(--char)}
 .btn.small{min-height:44px; padding-left:18px; font-size:15px}
 .btn.small .arr{width:34px; height:34px}
 .btns{display:flex; flex-wrap:wrap; gap:12px}
@@ -118,20 +117,27 @@ em{font-style:italic; color:var(--ochre-deep)}
 body.locked{overflow:hidden}
 @media (min-width:1000px){ .menu{display:none} }
 
-/* ===== Hero ===== */
-.hero{position:relative; min-height:100svh; display:flex; align-items:flex-end; overflow:hidden; isolation:isolate; color:var(--sand); background:var(--char)}
-.hero-media{position:absolute; inset:0; z-index:-1}
-.hero-media img{width:100%; height:100%; object-fit:cover; transform:scale(1.08); transition:transform 2.4s var(--ease)}
+/* ===== Hero: split screen ===== */
+.hero{display:grid; background:var(--sand-2)}
+.hero-media{position:relative; overflow:hidden; aspect-ratio:4/5; max-height:72svh; width:100%; background:var(--dune)}
+.hero-media img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 22%; transform:scale(1.08); transition:transform 2.4s var(--ease)}
 .hero.ready .hero-media img{transform:scale(1)}
-.hero-media::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(30,28,26,.4) 0%, rgba(30,28,26,.08) 35%, rgba(30,28,26,.78) 76%, var(--char) 100%)}
-.hero .wrap{padding-bottom:clamp(48px, 8vw, 96px); padding-top:140px}
-.hero .eyebrow{color:#E3D9C8}
-.hero h1{font-size:clamp(58px, 10.8vw, 168px); max-width:11.5ch; margin-left:-.04em}
-.hero .lede{margin-top:28px; color:#E3D9C8}
+.hero-copy{padding:40px var(--pad) 72px; display:flex; flex-direction:column; justify-content:flex-end}
+.hero .eyebrow{letter-spacing:.12em}
+.hero h1{font-size:clamp(56px, 8.6vw, 150px); max-width:11ch; margin-left:-.04em}
+.hero .lede{margin-top:28px; max-width:44ch}
 .hero .btns{margin-top:36px}
-.facts{display:grid; list-style:none; margin:48px 0 0; padding:0; max-width:980px}
-.facts li{padding:14px 0; box-shadow:inset 0 1px 0 rgba(233,225,211,.2); font-size:15px; color:#E3D9C8}
-@media (min-width:800px){ .facts{grid-template-columns:repeat(3,1fr); gap:24px} }
+.facts{display:grid; list-style:none; margin:56px 0 0; padding:0}
+.facts li{padding:14px 0; box-shadow:inset 0 1px 0 rgba(30,28,26,.16); font-size:15px; color:var(--muted)}
+.hero-credit{position:absolute; right:16px; bottom:14px; font-size:12px; letter-spacing:.04em; color:#F3EEE5; text-shadow:0 1px 8px rgba(0,0,0,.4)}
+@media (min-width:1000px){
+  .hero{grid-template-columns:7fr 5fr; height:100svh; min-height:760px; max-height:1100px}
+  .hero-media{order:2; aspect-ratio:auto; max-height:none; height:100%}
+  .hero-copy{padding:132px clamp(40px, 5vw, 96px) 56px max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad)))}
+  .hero h1{font-size:clamp(64px, 6.9vw, 124px); max-width:12.5ch}
+  .facts{margin-top:48px}
+  .facts{grid-template-columns:repeat(3,1fr); gap:24px}
+}
 
 /* ===== About ===== */
 .about h2{font-size:clamp(44px, 7vw, 120px); max-width:17ch}
@@ -380,10 +386,10 @@ footer{background:var(--night); color:var(--sand); padding:clamp(72px, 10vw, 128
 
 <main id="main">
 
-<!-- Hero -->
+<!-- Hero: split screen -->
 <section class="hero" id="top">
-  <div class="hero-media"><img fetchpriority="high" width="1400" height="933" src="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="100vw" alt="Swakopmund beachfront at sunset"></div>
-  <div class="wrap">
+  <div class="hero-media"><img fetchpriority="high" width="1400" height="2100" src="https://images.unsplash.com/photo-1696518792391-401178ca874f?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1696518792391-401178ca874f?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1696518792391-401178ca874f?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1696518792391-401178ca874f?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="(min-width:1000px) 42vw, 100vw" alt="Portrait of a Herero woman in a traditional horned headdress, Namibia"></div>
+  <div class="hero-copy">
     <p class="eyebrow">Swakopmund · Walvis Bay · Windhoek</p>
     <h1>Eat, sleep &amp; travel <em>the Namibian way.</em></h1>
     <p class="lede">Cultural tours led by Namibian guides, through the grassroots communities most visitors never get to see.</p>
@@ -416,7 +422,7 @@ footer{background:var(--night); color:var(--sand); padding:clamp(72px, 10vw, 128
 </section>
 
 <figure class="bleed" style="margin:0">
-  <img loading="lazy" decoding="async" width="1400" height="933" src="https://images.unsplash.com/photo-1579780420904-759fb0f2e489?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1579780420904-759fb0f2e489?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1579780420904-759fb0f2e489?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1579780420904-759fb0f2e489?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="100vw" alt="A historic church with a clock tower in Swakopmund">
+  <img loading="lazy" decoding="async" width="1400" height="933" src="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" srcset="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="100vw" alt="Swakopmund beachfront at sunset">
   <figcaption>Swakopmund, on the Atlantic edge of the Namib.</figcaption>
 </figure>
 
@@ -750,7 +756,7 @@ footer{background:var(--night); color:var(--sand); padding:clamp(72px, 10vw, 128
     </div>
     <div class="foot-base">
       <p>© 2027 Hafeni Tourism Group</p>
-      <p>Photos on <a href="https://unsplash.com" rel="noopener">Unsplash</a> by Birger Strahl, Grant Durr, Emmanuel Offei, Datingscout, David Lartey, Andrew Svk, Colin Watts, Ndumiso and Femoree.</p>
+      <p>Photos on <a href="https://unsplash.com" rel="noopener">Unsplash</a> by Christian Weiss, Birger Strahl, Grant Durr, Emmanuel Offei, Datingscout, David Lartey, Andrew Svk and Femoree.</p>
       <p>Design concept by TheOnePercent1%</p>
     </div>
   </div>
