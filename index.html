@@ -23,7 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="https://images.unsplash.com/photo-1696518792391-401178ca874f?auto=format&amp;fit=crop&amp;w=1400&amp;q=80">
 <style>
-:root{
+:root{--row-h:max(860px, 92svh); 
   --sand:#E9E1D3; --sand-2:#F3EEE5; --dune:#D6C7AE;
   --char:#1E1C1A; --char-2:#2A2724; --char-3:#36322E; --night:#161412;
   --ochre:#B8862F; --ochre-h:#D4A24C; --ochre-deep:#946A24; --ochre-ink:#7A591C;
@@ -187,8 +187,8 @@ body.locked{overflow:hidden}
 .stop-media img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
 .stop.photo .stop-text{padding:48px var(--pad) 72px}
 @media (min-width:1000px){
-  .stop.photo{grid-template-columns:55fr 45fr; min-height:92svh}
-  .stop.photo.flip{grid-template-columns:45fr 55fr}
+  /* exact 50/50 checkerboard: photo and text halves alternate, edges meet on the centre line */
+  .stop.photo{grid-template-columns:1fr 1fr; min-height:var(--row-h)}
   .stop.photo.flip .stop-media{order:2}
   .stop-media{aspect-ratio:auto}
   .stop.photo .stop-text{align-self:center; padding:72px clamp(48px, 6vw, 112px)}
@@ -213,11 +213,14 @@ body.locked{overflow:hidden}
 
 /* ===== Restaurant ===== */
 .split{display:grid; background:var(--char); color:var(--sand)}
-@media (min-width:1000px){ .split{grid-template-columns:1fr 1fr; min-height:820px} }
-.split-media{position:relative; aspect-ratio:4/3; overflow:hidden}
+@media (min-width:1000px){
+  .split{grid-template-columns:1fr 1fr; min-height:var(--row-h)}
+}
+.split-media{position:relative; aspect-ratio:4/5; overflow:hidden}
 @media (min-width:1000px){ .split-media{aspect-ratio:auto} }
 .split-media img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
 .split-body{padding:clamp(64px, 8vw, 128px) var(--pad); display:flex; flex-direction:column; justify-content:center; gap:28px; max-width:720px}
+@media (min-width:1000px){ .split-body{max-width:none; padding:72px clamp(48px, 6vw, 112px)} }
 .split-body h2{font-size:clamp(33px, 4.2vw, 66px)}
 .menu-list{list-style:none; margin:0; padding:0; max-width:520px}
 .menu-list li{display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:14px 0; box-shadow:inset 0 -1px 0 rgba(233,225,211,.16); font-family:var(--serif); font-size:26px; line-height:1.1}
