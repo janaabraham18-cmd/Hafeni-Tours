@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hafeni Tours | Cultural township tours in Swakopmund, Namibia</title>
-<meta name="description" content="Cultural township tours of Mondesa, Swakopmund, with a home-cooked Namibian lunch at Hafeni Traditional Restaurant. Run by locals since 2011, plus coastal excursions and transfers.">
+<meta name="description" content="Cultural tours led by Namibian guides through Mondesa and the grassroots communities of Swakopmund, Walvis Bay and Windhoek. Township tours, home cooking and coastal excursions since 2011.">
 <meta name="theme-color" content="#2A1420">
 <link rel="canonical" href="https://hafenitoursnam.com/">
 <link rel="icon" type="image/svg+xml" href="assets/hafeni-mark.svg">
@@ -104,12 +104,12 @@ p{margin:0}
 .no-js .reveal{opacity:1; transform:none; filter:none}
 
 /* ===== Nav ===== */
-.nav{position:fixed; top:14px; left:50%; transform:translateX(-50%); z-index:100; width:min(calc(100% - 24px), 1080px); display:flex; align-items:center; justify-content:space-between; gap:16px; padding:6px 6px 6px 16px; border-radius:999px; background:rgba(42,20,32,.55); -webkit-backdrop-filter:blur(18px) saturate(140%); backdrop-filter:blur(18px) saturate(140%); box-shadow:inset 0 0 0 1px rgba(238,234,227,.14)}
+.nav{position:fixed; top:14px; left:50%; transform:translateX(-50%); z-index:100; width:min(calc(100% - 24px), 1160px); display:flex; align-items:center; justify-content:space-between; gap:16px; padding:6px 6px 6px 16px; border-radius:999px; background:rgba(42,20,32,.74); -webkit-backdrop-filter:blur(18px) saturate(140%); backdrop-filter:blur(18px) saturate(140%); box-shadow:inset 0 0 0 1px rgba(238,234,227,.14)}
 .brand{display:flex; align-items:center; gap:10px; text-decoration:none; min-height:44px}
 .brand svg{width:34px; height:34px; color:var(--fog); flex:none}
 .brand span{font-family:var(--serif); font-size:26px; line-height:1}
 .nav-links{display:none; list-style:none; margin:0; padding:0; gap:4px}
-.nav-links a{display:flex; align-items:center; min-height:44px; padding:0 14px; border-radius:999px; text-decoration:none; font-size:15px; color:var(--muted-d); transition:color .3s var(--ease), background-color .3s var(--ease)}
+.nav-links a{display:flex; align-items:center; min-height:44px; padding:0 12px; border-radius:999px; text-decoration:none; font-size:15px; color:var(--muted-d); transition:color .3s var(--ease), background-color .3s var(--ease)}
 .nav-links a:hover{color:var(--fog); background:rgba(238,234,227,.08)}
 .nav .btn{min-height:44px; padding-left:18px; font-size:15px}
 .nav .btn .arr{width:34px; height:34px}
@@ -149,7 +149,7 @@ body.locked{overflow:hidden}
 .hero.ready .hero-media img{transform:scale(1)}
 .hero-media::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(42,20,32,.35) 0%, rgba(42,20,32,.1) 35%, rgba(42,20,32,.82) 78%, var(--plum) 100%)}
 .hero .wrap{padding-bottom:clamp(48px, 8vw, 96px); padding-top:140px}
-.hero h1{font-size:clamp(56px, 11.6vw, 168px); max-width:13ch}
+.hero h1{font-size:clamp(56px, 10.4vw, 160px); max-width:12ch}
 .hero .lede{margin-top:28px; color:#E4D8DD}
 .hero .btns{margin-top:36px}
 
@@ -263,6 +263,64 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
 .foot-base a{display:inline-block; padding-block:12px; margin-block:-12px; text-decoration-color:rgba(203,189,195,.4); text-underline-offset:3px}
 @media (min-width:900px){ .foot-base{grid-template-columns:auto 1fr auto; gap:32px} }
 
+
+/* Hero facts */
+.facts{display:grid; gap:0; list-style:none; margin:48px 0 0; padding:0; max-width:980px}
+.facts li{display:flex; align-items:baseline; gap:12px; padding:14px 0; box-shadow:inset 0 1px 0 rgba(238,234,227,.16); font-size:15px; color:#E4D8DD}
+.facts li::before{content:""; flex:none; width:6px; height:6px; border-radius:50%; background:var(--yellow); transform:translateY(-3px)}
+@media (min-width:800px){ .facts{grid-template-columns:repeat(3,1fr); gap:24px} }
+
+/* ===== 3. About ===== */
+.about h2{font-size:clamp(40px, 5.8vw, 92px); max-width:20ch}
+.about-body{display:grid; gap:48px; margin-top:56px}
+@media (min-width:1000px){ .about-body{grid-template-columns:5fr 7fr; gap:64px; align-items:start} }
+.icons{display:grid; grid-template-columns:1fr 1fr; gap:12px; list-style:none; margin:0; padding:0}
+.icons .core{display:flex; flex-direction:column; justify-content:space-between; gap:40px; min-height:168px; padding:24px}
+.icons svg{width:36px; height:36px; color:var(--plum)}
+.icons svg .y{color:var(--yellow)}
+.icons h3{font-size:clamp(24px, 2.4vw, 32px)}
+@media (max-width:399px){ .icons .core{min-height:140px; padding:20px} }
+
+/* ===== 4. Tours ===== */
+.tours-head{display:grid; gap:24px; align-items:end}
+@media (min-width:1000px){ .tours-head{grid-template-columns:1.4fr 1fr} }
+.tours-head .lede{margin:0}
+.chips{display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; margin:40px calc(var(--pad) * -1) 0; padding:4px var(--pad); list-style:none}
+.chips::-webkit-scrollbar{display:none}
+@media (min-width:1000px){ .chips{flex-wrap:wrap; overflow:visible; margin-inline:0; padding-inline:0} }
+.chip{flex:none; white-space:nowrap; min-height:44px; padding:0 18px; border-radius:999px; border:0; cursor:pointer; font-size:15px; background:rgba(238,234,227,.06); box-shadow:inset 0 0 0 1px rgba(238,234,227,.18); color:var(--muted-d); transition:background-color .3s var(--ease), color .3s var(--ease), transform .5s var(--ease)}
+.chip:hover{color:var(--fog); background:rgba(238,234,227,.12)}
+.chip:active{transform:scale(.98)}
+.chip[aria-pressed="true"]{background:var(--yellow); color:var(--ink); box-shadow:none}
+.bento{display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); gap:16px; margin-top:32px; list-style:none; padding:0}
+.bento>li{grid-column:span 12; min-width:0}
+@media (min-width:700px){ .bento>li{grid-column:span 6} .bento>li.cta{grid-column:span 12} }
+@media (min-width:1000px){ .bento>li{grid-column:span 4} .bento>li.big,.bento>li.cta{grid-column:span 8} }
+.bento>li[hidden]{display:none}
+.tour .core{display:flex; flex-direction:column; overflow:hidden}
+.tour .ph{position:relative; aspect-ratio:4/3; overflow:hidden; border-radius:16px; margin:6px 6px 0}
+.tour.big .ph{aspect-ratio:16/10}
+@media (min-width:1000px){ .tour.big .ph{aspect-ratio:auto; flex:1 1 auto; min-height:300px} .tour.big .core{min-height:100%} }
+.tour .ph img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform 1.2s var(--ease)}
+.tour:hover .ph img{transform:scale(1.04)}
+.tour .tag{position:absolute; left:12px; top:12px; padding:7px 12px; border-radius:999px; font-size:12px; letter-spacing:.08em; text-transform:uppercase; background:rgba(42,20,32,.72); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); color:var(--fog)}
+.tour .body{padding:22px 22px 22px; display:flex; flex-direction:column; gap:10px; flex:none}
+.tour h3{font-size:clamp(28px, 2.6vw, 36px)}
+.tour.big h3{font-size:clamp(32px, 3.6vw, 52px)}
+.tour .line{color:var(--muted-d); font-weight:300; font-size:16px}
+.tour .foot{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px 16px; margin-top:12px}
+.tour .when{font-size:14px; color:var(--muted-d)}
+.tour .price{font-family:var(--serif); font-size:34px; line-height:1; color:var(--yellow); white-space:nowrap}
+.tour .price small{font:400 13px var(--sans); color:var(--muted-d); margin-left:4px}
+.tour .btn{align-self:flex-start; min-height:44px; padding-left:18px; font-size:15px}
+.tour .btn .arr{width:34px; height:34px}
+.tour.ask .price{font-size:26px}
+.cta .core{background:var(--plum-3); padding:clamp(28px, 4vw, 48px); display:flex; flex-direction:column; justify-content:space-between; gap:32px; min-height:100%}
+.cta h3{font-size:clamp(32px, 3.6vw, 52px); max-width:18ch}
+.incl{margin-top:20px; font-size:15px; color:var(--muted-d)}
+.incl b{color:var(--yellow); font-weight:500}
+.filter-status{margin-top:16px; font-size:14px; color:var(--muted-d)}
+
 /* Reduced motion */
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -299,10 +357,10 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
     </a>
     <ul class="nav-links">
       <li><a href="#tours">Tours</a></li>
-      <li><a href="#mondesa">Mondesa</a></li>
+      <li><a href="#mondesa">A day in Mondesa</a></li>
       <li><a href="#restaurant">Restaurant</a></li>
       <li><a href="#community">Community</a></li>
-      <li><a href="#coast">Coast</a></li>
+      <li><a href="#coast">Coast &amp; transfers</a></li>
     </ul>
     <a class="btn nav-cta" href="#reserve">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
@@ -312,10 +370,10 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
 <div class="menu" id="menu" aria-hidden="true">
   <ol>
     <li><a href="#tours">Tours</a></li>
-    <li><a href="#mondesa">Mondesa</a></li>
+    <li><a href="#mondesa">A day in Mondesa</a></li>
     <li><a href="#restaurant">Restaurant</a></li>
     <li><a href="#community">Community</a></li>
-    <li><a href="#coast">Coast</a></li>
+    <li><a href="#coast">Coast &amp; transfers</a></li>
     <li><a href="#reserve">Reserve</a></li>
   </ol>
   <p class="menu-foot"><a href="tel:+264812773074">+264 81 277 3074</a><a href="mailto:info@hafenitoursnam.com">info@hafenitoursnam.com</a></p>
@@ -323,31 +381,182 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
 
 <main id="main">
 
-<!-- ===== 1. Hero ===== -->
-<!-- PART-2: hero copy and sections 2 to 4 go here once part 2 of the brief arrives -->
+<!-- ===== 2. Hero ===== -->
 <section class="hero" id="top">
   <div class="hero-media">
     <img src="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"
          srcset="https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1594137833275-ff977562796a?auto=format&amp;fit=crop&amp;w=2200&amp;q=80 2200w"
          sizes="100vw" width="1400" height="933" fetchpriority="high"
-         alt="Evening light over Swakopmund on the Namibian coast">
+         alt="Swakopmund beachfront at sunset">
   </div>
   <div class="wrap">
-    <p class="eyebrow">Swakopmund · Namibia · Since 2011</p>
-    <h1>Cultural township tours, <em>told by locals.</em></h1>
-    <p class="lede">Walk Mondesa with the people who live there, then sit down to a home-cooked Namibian meal at our own restaurant.</p>
+    <p class="eyebrow">Swakopmund · Walvis Bay · Windhoek</p>
+    <h1>Eat, sleep &amp; travel <em>the Namibian way.</em></h1>
+    <p class="lede">Cultural tours led by Namibian guides, through the grassroots communities most visitors never get to see.</p>
     <div class="btns">
-      <a class="btn" href="#reserve">Reserve a tour <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      <a class="btn ghost" href="#mondesa">See the morning <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      <a class="btn" href="#tours">Find your tour <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      <a class="btn ghost" href="https://wa.me/264812773074?text=Hello%20Hafeni%20Tours%2C%20I%20have%20a%20question%20about%20your%20tours." target="_blank" rel="noopener">Ask on WhatsApp <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+    </div>
+    <ul class="facts">
+      <li>Since 2011 in Swakopmund</li>
+      <li>11 guided tours by day and night</li>
+      <li>Local guides and local food on every route</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 3. About ===== -->
+<section class="section light about" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">About Hafeni</p>
+      <h2 id="about-h">Namibia's stories are best told <em>in the townships, at the table,</em> by the people who live them.</h2>
+    </div>
+    <div class="about-body">
+      <p class="lede reveal">Hafeni Tourism Group is based in Swakopmund. Our township tours bring together Namibia's history, culture, art and food, on community routes well away from the usual tourist trail.</p>
+      <ul class="icons">
+        <li class="bezel reveal"><div class="core">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="9" r="4"/><circle class="y" cx="24" cy="9" r="4" fill="currentColor" stroke="none"/><path d="M6 30v-8a7 7 0 0 1 14 0v8M20 22a6 6 0 0 1 10 4.5V30"/></svg>
+          <h3>Local guides</h3></div></li>
+        <li class="bezel reveal"><div class="core">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 30s-11-6.5-11-14a6 6 0 0 1 11-3.3A6 6 0 0 1 29 16c0 7.5-11 14-11 14z"/><circle class="y" cx="18" cy="16" r="2.5" fill="currentColor" stroke="none"/></svg>
+          <h3>Made personal</h3></div></li>
+        <li class="bezel reveal"><div class="core">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 28C8 15 16 8 29 7c0 13-7 21-19 21"/><path d="M8 28l11-11"/><circle class="y" cx="25" cy="11" r="2.5" fill="currentColor" stroke="none"/></svg>
+          <h3>Eco-friendly</h3></div></li>
+        <li class="bezel reveal"><div class="core">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19h26a13 13 0 0 1-26 0z"/><path d="M14 13c0-2 2-2 2-4M20 13c0-2 2-2 2-4"/><circle class="y" cx="18" cy="23" r="2.5" fill="currentColor" stroke="none"/></svg>
+          <h3>Local food</h3></div></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- ===== 2–4: pending part 2 ===== -->
-<section class="section light" id="tours">
-  <div class="wrap reveal">
-    <p class="eyebrow">Tours</p>
-    <h2>Our <em>tours.</em></h2>
+<!-- ===== 4. Tours ===== -->
+<section class="section" id="tours" aria-labelledby="tours-h">
+  <div class="wrap">
+    <div class="tours-head reveal">
+      <div>
+        <p class="eyebrow">Tours</p>
+        <h2 id="tours-h">Choose how you want to <em>meet Namibia.</em></h2>
+      </div>
+      <p class="lede">Eleven ways in, by day and by night. <span class="incl"><b>Every tour includes pick-up.</b></span></p>
+    </div>
+    <ul class="chips" role="list" aria-label="Filter tours">
+      <li><button class="chip" type="button" data-filter="all" aria-pressed="true">All tours</button></li>
+      <li><button class="chip" type="button" data-filter="township" aria-pressed="false">Township life</button></li>
+      <li><button class="chip" type="button" data-filter="food" aria-pressed="false">Food</button></li>
+      <li><button class="chip" type="button" data-filter="after-dark" aria-pressed="false">After dark</button></li>
+      <li><button class="chip" type="button" data-filter="coast" aria-pressed="false">Coast &amp; desert</button></li>
+      <li><button class="chip" type="button" data-filter="cruise" aria-pressed="false">Cruise guests</button></li>
+    </ul>
+    <p class="filter-status sr-only" id="filter-status" role="status" aria-live="polite"></p>
+    <ul class="bento">
+    <li class="tour big reveal" data-cats="township food"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="1400" height="875" src="https://images.unsplash.com/photo-1576599875928-56b40063f3cb?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Colourful historic buildings and palm trees in Swakopmund"><span class="tag">Township life</span></div>
+      <div class="body">
+        <h3>Mondesa Cultural Township Tour</h3>
+        <p class="line">Markets, a school, the women’s arts centre and lunch at our own restaurant, with the people who live here.</p>
+        <div class="foot"><span class="when">3 hrs · 10:00 or 15:00</span><span class="price">N$900<small>pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Mondesa Cultural Township Tour" aria-label="Reserve: Mondesa Cultural Township Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="tour reveal" data-cats="township after-dark"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1592654366054-3edfaf6caca1?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Waves breaking by the Swakopmund jetty at sunset"><span class="tag">After dark</span></div>
+      <div class="body">
+        <h3>Mondesa by Night</h3>
+        <p class="line">See the township come alive after sunset, with dinner and music.</p>
+        <div class="foot"><span class="when">3 to 4 hrs · 17:00 or 17:30</span><span class="price">N$1,000<small>pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Mondesa by Night" aria-label="Reserve: Mondesa by Night">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="tour reveal" data-cats="food township"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1650815232474-12d5b9375d63?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Food frying over an open fire at an outdoor market"><span class="tag">Food</span></div>
+      <div class="body">
+        <h3>Traditional Township Cooking Experience</h3>
+        <p class="line">Shop the market, then cook a Namibian meal alongside a local host.</p>
+        <div class="foot"><span class="when">3 hrs · 10:00 and 15:00</span><span class="price">N$1,100<small>pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Traditional Township Cooking Experience" aria-label="Reserve: Traditional Township Cooking Experience">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="tour big reveal" data-cats="coast"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="1400" height="875" src="https://images.unsplash.com/photo-1693837996567-1ed7f5138cb2?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Namib dunes meeting the Atlantic coast"><span class="tag">Coast &amp; desert</span></div>
+      <div class="body">
+        <h3>Topnaar Community Tour</h3>
+        <p class="line">Meet the Topnaar, one of Namibia’s oldest communities, living on the edge of the Namib.</p>
+        <div class="foot"><span class="when">4 hrs · from 10:00</span><span class="price">N$1,600<small>pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Topnaar Community Tour" aria-label="Reserve: Topnaar Community Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="tour reveal" data-cats="coast"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1639402479720-fb4464582470?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Flamingos on the Walvis Bay lagoon"><span class="tag">Coast &amp; desert</span></div>
+      <div class="body">
+        <h3>Walvis Bay Scenic Tour</h3>
+        <p class="line">The lagoon, the harbour and the town, at an easy pace. Minimum two guests.</p>
+        <div class="foot"><span class="when">Min. 2 guests</span><span class="price">N$1,500<small>pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Walvis Bay Scenic Tour" aria-label="Reserve: Walvis Bay Scenic Tour">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="tour reveal" data-cats="cruise township"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1591375458792-2bebe9defd19?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Aerial view of a harbour and town on the Namibian coast"><span class="tag">Cruise guests</span></div>
+      <div class="body">
+        <h3>Cruise Liner Cultural Tours</h3>
+        <p class="line">Timed around your ship, with pick-up and drop-off at the harbour.</p>
+        <div class="foot"><span class="when">4 to 6 hrs</span><span class="price">N$1,400<small>pp</small></span></div>
+        <a class="btn" href="#reserve" data-tour="Cruise Liner Cultural Tours" aria-label="Reserve: Cruise Liner Cultural Tours">Reserve <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="tour ask reveal" data-cats="food after-dark township"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1611652951546-7dde1b5f804c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Dancers in traditional dress performing outdoors"><span class="tag">Food</span></div>
+      <div class="body">
+        <h3>Traditional Dinner in the Township</h3>
+        <p class="line">An evening meal at Hafeni with local drinks and a youth performance.</p>
+        <div class="foot"><span class="when">Evening</span><span class="price">Ask us</span></div>
+        <a class="btn" href="#reserve" data-tour="Traditional Dinner in the Township" aria-label="Ask about this: Traditional Dinner in the Township">Ask about this <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="tour ask reveal" data-cats="culture"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1658239827367-2a7ee4d5c4eb?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="A Himba woman in traditional dress and jewellery"><span class="tag">Culture</span></div>
+      <div class="body">
+        <h3>Nomadic Himba Cultural Tour</h3>
+        <p class="line">An introduction to Himba culture and traditions.</p>
+        <div class="foot"><span class="when">On request</span><span class="price">Ask us</span></div>
+        <a class="btn" href="#reserve" data-tour="Nomadic Himba Cultural Tour" aria-label="Ask about this: Nomadic Himba Cultural Tour">Ask about this <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="tour ask reveal" data-cats="township"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1592654366365-ef1c15aedf0c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="A palm-lined street in Swakopmund with dunes beyond"><span class="tag">Township life</span></div>
+      <div class="body">
+        <h3>Mondesa Township Bicycle Tour</h3>
+        <p class="line">Mondesa by bike, at street level.</p>
+        <div class="foot"><span class="when">On request</span><span class="price">Ask us</span></div>
+        <a class="btn" href="#reserve" data-tour="Mondesa Township Bicycle Tour" aria-label="Ask about this: Mondesa Township Bicycle Tour">Ask about this <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="tour ask reveal" data-cats="culture"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1579780420904-759fb0f2e489?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="A historic church with a clock tower in Swakopmund"><span class="tag">Culture</span></div>
+      <div class="body">
+        <h3>Historic City Tour</h3>
+        <p class="line">The buildings and stories behind the town’s colonial past.</p>
+        <div class="foot"><span class="when">On request</span><span class="price">Ask us</span></div>
+        <a class="btn" href="#reserve" data-tour="Historic City Tour" aria-label="Ask about this: Historic City Tour">Ask about this <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="tour ask reveal" data-cats="township"><article class="bezel"><div class="core">
+      <div class="ph"><img loading="lazy" decoding="async" width="800" height="600" src="https://images.unsplash.com/photo-1586100810957-e4a1fed8c645?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Christ Church, a landmark in Windhoek"><span class="tag">Township life</span></div>
+      <div class="body">
+        <h3>Windhoek Katutura Township Tour</h3>
+        <p class="line">Windhoek’s largest township, with a local guide.</p>
+        <div class="foot"><span class="when">On request</span><span class="price">Ask us</span></div>
+        <a class="btn" href="#reserve" data-tour="Windhoek Katutura Township Tour" aria-label="Ask about this: Windhoek Katutura Township Tour">Ask about this <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </div></article></li>
+    <li class="cta reveal" data-cats="all"><div class="bezel"><div class="core">
+      <h3>Not sure which one? <em>Tell us what you love.</em></h3>
+      <p class="line" style="color:var(--muted-d)">Send us a message and we’ll suggest a route, or put two tours together in one day.</p>
+      <div class="btns"><a class="btn" href="https://wa.me/264812773074?text=Hello%20Hafeni%20Tours%2C%20I%20have%20a%20question%20about%20your%20tours." target="_blank" rel="noopener">Ask on WhatsApp <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
+    </div></div></li>
+    </ul>
   </div>
 </section>
 
@@ -386,7 +595,7 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
         <li class="pill">Starts 10:00 or 15:00</li>
         <li class="pill">N$900 per person</li>
       </ul>
-      <a class="btn" href="#reserve" data-tour="Mondesa township tour">Reserve this tour <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      <a class="btn" href="#reserve" data-tour="Mondesa Cultural Township Tour">Reserve this tour <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
     </div>
   </div>
 </section>
@@ -396,7 +605,7 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
   <div class="split-media">
     <img loading="lazy" decoding="async" width="1400" height="1050"
          src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"
-         alt="A table set with traditional Namibian dishes">
+         alt="Cooked greens served with maize porridge">
   </div>
   <div class="split-body reveal">
     <p class="eyebrow">Hafeni Traditional Restaurant</p>
@@ -409,8 +618,8 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
       <li class="pill">Live performance</li>
     </ul>
     <div class="btns">
-      <a class="btn" href="#reserve" data-tour="Traditional dinner at Hafeni">Book a dinner <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-      <a class="btn ghost" href="#reserve" data-tour="Cooking experience">Cook it yourself <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      <a class="btn" href="#reserve" data-tour="Traditional Dinner in the Township">Book a dinner <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      <a class="btn ghost" href="#reserve" data-tour="Traditional Township Cooking Experience">Cook it yourself <span class="arr"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
     </div>
   </div>
 </section>
@@ -512,9 +721,17 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
           <div class="field">
             <label for="f-tour">Tour</label>
             <select id="f-tour" name="tour" required>
-              <option>Mondesa township tour</option>
-              <option>Traditional dinner at Hafeni</option>
-              <option>Cooking experience</option>
+              <option>Mondesa Cultural Township Tour</option>
+              <option>Mondesa by Night</option>
+              <option>Traditional Township Cooking Experience</option>
+              <option>Topnaar Community Tour</option>
+              <option>Walvis Bay Scenic Tour</option>
+              <option>Cruise Liner Cultural Tours</option>
+              <option>Traditional Dinner in the Township</option>
+              <option>Nomadic Himba Cultural Tour</option>
+              <option>Mondesa Township Bicycle Tour</option>
+              <option>Historic City Tour</option>
+              <option>Windhoek Katutura Township Tour</option>
               <option>Transfer</option>
               <option>Coastal excursion</option>
               <option>Something else</option>
@@ -556,9 +773,9 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
     <p class="foot-tag">Cultural tours · Namibia</p>
     <div class="foot-cols">
       <div><h4>Tours</h4><ul>
-        <li><a href="#mondesa">Mondesa township tour</a></li>
-        <li><a href="#restaurant">Traditional dinner</a></li>
-        <li><a href="#restaurant">Cooking experience</a></li>
+        <li><a href="#tours">Mondesa Cultural Township Tour</a></li>
+        <li><a href="#tours">Mondesa by Night</a></li>
+        <li><a href="#tours">Township Cooking Experience</a></li>
         <li><a href="#tours">All tours</a></li>
       </ul></div>
       <div><h4>Coast</h4><ul>
@@ -645,6 +862,23 @@ footer{background:var(--ink); color:var(--fog); padding:clamp(72px, 10vw, 128px)
   track.addEventListener('scrollend', ends);
   track.addEventListener('scroll', () => { clearTimeout(track._t); track._t = setTimeout(ends, 120); }, { passive: true });
   ends();
+
+
+  // Tour filter
+  const chipsEl = document.querySelectorAll('.chip');
+  const tourItems = document.querySelectorAll('.bento > li');
+  const status = document.getElementById('filter-status');
+  chipsEl.forEach(c => c.addEventListener('click', () => {
+    const f = c.dataset.filter;
+    chipsEl.forEach(x => x.setAttribute('aria-pressed', x === c));
+    let n = 0;
+    tourItems.forEach(li => {
+      const show = f === 'all' || li.dataset.cats === 'all' || li.dataset.cats.split(' ').includes(f);
+      li.hidden = !show;
+      if (show) { li.classList.add('in'); if (li.dataset.cats !== 'all') n++; }
+    });
+    status.textContent = n + (n === 1 ? ' tour' : ' tours') + ' shown';
+  }));
 
   // Preselect tour from "Reserve" buttons
   const tourSel = document.getElementById('f-tour');
